@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services | Web, Mobile Apps, E-Commerce, ERP & Digital Marketing | InspireZest Technologies</title>
+<meta name="description" content="InspireZest Technologies services in Kollam, Kerala & Abu Dhabi: web development, mobile apps, software & AI integrations, ERP systems, e-commerce, digital marketing, branding, SEO, Google Ads and logo design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--p:#a13fe8;--b:#009dff;--pk:#ff4d8d;--ink:#fff;--mut:#b4bccb}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:#030208}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:#030208;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.num,.logo,nav a,.fbtn{font-family:Montserrat,sans-serif}
+::selection{background:rgba(161,63,232,.55)}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:#06040d}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--p),var(--b));border-radius:9px}
+
+#fx-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#webgl-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:35;pointer-events:none}
+#sp{position:fixed;top:0;left:0;height:2px;width:0;z-index:60;background:linear-gradient(90deg,var(--pk),var(--p),var(--b))}
+
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,56px);height:68px;transition:.3s}
+header.s{background:rgba(3,2,8,.62);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+.logo{font-weight:800;font-size:18px;letter-spacing:.02em;text-decoration:none;color:#fff}
+.logo span{background:linear-gradient(90deg,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+nav{position:fixed;top:16px;right:clamp(12px,3vw,40px);z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:1px;padding:0;background:none;animation:mnu .7s .2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes mnu{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+nav a{display:inline-flex;align-items:center;gap:6px;font:500 14px "Plus Jakarta Sans";text-transform:lowercase;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.65);text-decoration:none;padding:4px 0;transition:.2s}
+nav a::after{content:"↗";font-size:12px;transition:.25s}
+nav a:hover,nav a.act{color:#d8b4fe}
+nav a:hover::after{transform:translate(2px,-2px)}
+
+main{position:relative;z-index:10}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+.eb{font:800 11px Montserrat;letter-spacing:.26em;text-transform:uppercase;background:linear-gradient(90deg,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.pill{display:inline-block;padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);backdrop-filter:blur(10px);font:700 10px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:#d6dbe6}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:99px;font-weight:700;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#fff;text-decoration:none;background:linear-gradient(90deg,var(--p),var(--b));box-shadow:0 10px 34px rgba(161,63,232,.36);transition:.3s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,157,255,.5)}
+.btn.g{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.24);backdrop-filter:blur(10px)}
+.btn.g:hover{background:rgba(255,255,255,.14)}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+
+.page-hero{padding:148px 24px 42px;text-align:center}
+.page-hero h1{font-size:clamp(32px,5.4vw,66px);font-weight:700;line-height:1.08;letter-spacing:-.03em;max-width:880px;margin:18px auto 18px}
+.page-hero h1 em{font-style:normal;background:linear-gradient(90deg,#ff7aa8,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:clamp(14px,1.4vw,17px);line-height:1.75;max-width:650px;margin:0 auto}
+
+/* Filter Pills */
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:38px 0 14px}
+.fbtn{padding:10px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#d0d7e5;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:.25s;backdrop-filter:blur(10px)}
+.fbtn:hover{border-color:rgba(192,132,252,.6);color:#fff}
+.fbtn.on{background:linear-gradient(90deg,var(--p),var(--b));border-color:transparent;color:#fff;box-shadow:0 8px 26px rgba(161,63,232,.36)}
+
+/* Services Grid */
+.sgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;padding-top:24px}
+.scard{position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:30px;border-radius:24px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px);transition:.35s;overflow:hidden}
+.scard::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at top right,rgba(161,63,232,.15),transparent 58%);opacity:0;transition:.35s;pointer-events:none}
+.scard:hover{transform:translateY(-6px);border-color:rgba(161,63,232,.6);background:rgba(255,255,255,.08)}
+.scard:hover::before{opacity:1}
+.scard.hide{display:none}
+
+.stop{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.snum{font:800 11px Montserrat;letter-spacing:.26em;color:#c084fc}
+.scat{font:700 9.5px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:#38bdf8;padding:5px 11px;border-radius:99px;background:rgba(0,157,255,.1);border:1px solid rgba(0,157,255,.26)}
+.scard h2{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.02em;margin-bottom:8px;color:#fff}
+.stag{font:italic 500 15px "Plus Jakarta Sans";color:#e7ecf5;margin-bottom:10px}
+.sds{color:var(--mut);font-size:14px;line-height:1.72;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.tags span{font:600 10px Montserrat;letter-spacing:.08em;padding:5px 10px;border-radius:8px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);color:#cfd6e6}
+
+.sfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
+.slink{font:700 10.5px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:.25s}
+.slink:hover{color:#38bdf8}
+
+/* Engagement Models & CTA */
+.sec{padding:92px 0}
+.sec-h{text-align:center;margin-bottom:44px}
+.sec-h h2{font-size:clamp(28px,4vw,46px);font-weight:700;letter-spacing:-.03em;margin-top:12px}
+.models{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mcard{padding:28px;border-radius:22px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(12px);transition:.3s}
+.mcard:hover{transform:translateY(-5px);border-color:rgba(0,157,255,.5)}
+.mcard b{display:block;font:800 11px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:#ff7aa8;margin-bottom:10px}
+.mcard h3{font-size:20px;margin-bottom:10px}
+.mcard p{color:var(--mut);font-size:13.5px;line-height:1.7}
+
+.cta-box{text-align:center;padding:64px 28px;border-radius:30px;background:linear-gradient(135deg,rgba(161,63,232,.16),rgba(0,157,255,.12));border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(16px)}
+.cta-box h2{font-size:clamp(26px,4vw,44px);font-weight:700;letter-spacing:-.03em;margin:14px 0}
+
+.info{display:flex;justify-content:center;gap:clamp(20px,4vw,48px);flex-wrap:wrap;margin-top:42px;text-align:left}
+.info div{max-width:250px;font-size:13px;line-height:1.7;color:var(--mut)}
+.info b{display:block;font:800 10px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-bottom:6px}
+.info a{color:inherit;text-decoration:none}
+.info a:hover{color:#fff}
+
+footer{position:relative;z-index:10;padding:26px;text-align:center;font-size:12px;color:#8b95a8;border-top:1px solid rgba(255,255,255,.07);background:rgba(3,2,8,.7)}
+footer a{color:inherit}
+
+@media(max-width:860px){.sgrid,.models{grid-template-columns:1fr}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="fx-canvas" aria-hidden="true"></canvas>
+<canvas id="webgl-canvas" aria-hidden="true"></canvas>
+<div id="sp"></div>
+
+<header id="hdr">
+  <a class="logo" href="{% url 'home' %}">#INSPIRE<span>ZEST</span></a>
+  <nav id="nav">
+    <a href="{% url 'home' %}">home</a>
+    <a href="{% url 'about' %}">about</a>
+    <a href="{% url 'portfolio' %}">portfolio</a>
+    <a href="{% url 'services' %}" class="act">services</a>
+    <a href="{% url 'contact' %}">contact us</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="pill">10 Specialized Capabilities</span>
+      <h1>Digital solutions built to <em>ship, scale &amp; convert</em></h1>
+      <p class="lead">From responsive websites, mobile apps, and AI-enabled software to ERP systems, e-commerce storefronts, and performance marketing — everything built under one roof in Kollam and Abu Dhabi.</p>
+
+      <div class="filters" id="filters">
+        <button class="fbtn on" data-f="all" type="button">All Services (10)</button>
+        <button class="fbtn" data-f="eng" type="button">Engineering &amp; AI</button>
+        <button class="fbtn" data-f="com" type="button">E-Commerce &amp; ERP</button>
+        <button class="fbtn" data-f="mkt" type="button">Growth &amp; Ads</button>
+        <button class="fbtn" data-f="des" type="button">Brand &amp; Design</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sgrid" id="sgrid">
+        <article class="scard" data-cat="eng">
+          <div>
+            <div class="stop"><span class="snum">01 / 10</span><span class="scat">Engineering</span></div>
+            <h2>Web Development</h2>
+            <p class="stag">Fast, modern websites built to convert.</p>
+            <p class="sds">HTML, CSS, JavaScript, React, Python and Flask: responsive websites and web apps that load fast and look sharp.</p>
+            <div class="tags"><span>React</span><span>Python &amp; Flask</span><span>Responsive UI</span><span>Core Web Vitals</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='web-development' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=Web+Development">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="eng">
+          <div>
+            <div class="stop"><span class="snum">02 / 10</span><span class="scat">Engineering</span></div>
+            <h2>Mobile Apps</h2>
+            <p class="stag">Apps people enjoy using.</p>
+            <p class="sds">Smooth, secure Android and iOS apps, from idea and wireframing to Play Store and App Store launch.</p>
+            <div class="tags"><span>iOS &amp; Android</span><span>Cross-Platform</span><span>API Sync</span><span>Store Launch</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='mobile-apps' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=Mobile+Apps">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="eng">
+          <div>
+            <div class="stop"><span class="snum">03 / 10</span><span class="scat">Engineering &amp; AI</span></div>
+            <h2>Software &amp; AI Integrations</h2>
+            <p class="stag">Tailored tools that fit how you work.</p>
+            <p class="sds">Custom software and bespoke AI integrations that replace manual steps with reliable, secure, automated systems.</p>
+            <div class="tags"><span>AI Integrations</span><span>Custom Portals</span><span>Automation</span><span>Cloud Security</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='software-development' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=Software+Development">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="com">
+          <div>
+            <div class="stop"><span class="snum">04 / 10</span><span class="scat">E-Commerce &amp; ERP</span></div>
+            <h2>ERP Systems</h2>
+            <p class="stag">One connected system for the business.</p>
+            <p class="sds">Inventory, accounts, HR and sales in one place, with live analytics and role-based access across branches.</p>
+            <div class="tags"><span>Inventory</span><span>Accounts &amp; Billing</span><span>HR &amp; Payroll</span><span>Live Analytics</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='erp-systems' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=ERP+Systems">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="com">
+          <div>
+            <div class="stop"><span class="snum">05 / 10</span><span class="scat">E-Commerce &amp; ERP</span></div>
+            <h2>E-Commerce</h2>
+            <p class="stag">Online stores that sell.</p>
+            <p class="sds">Fast, secure storefronts with smooth checkout, payment gateway integration, and streamlined inventory control.</p>
+            <div class="tags"><span>Custom Stores</span><span>Payment Gateways</span><span>Order Tracking</span><span>Cart Recovery</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='e-commerce' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=E-Commerce">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="mkt">
+          <div>
+            <div class="stop"><span class="snum">06 / 10</span><span class="scat">Growth &amp; Ads</span></div>
+            <h2>Digital Marketing</h2>
+            <p class="stag">Reach the right people.</p>
+            <p class="sds">Search, social and email campaigns crafted to bring qualified leads and measurable business growth.</p>
+            <div class="tags"><span>Social Campaigns</span><span>Lead Generation</span><span>Content Strategy</span><span>Analytics</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='digital-marketing' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=Digital+Marketing">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="des">
+          <div>
+            <div class="stop"><span class="snum">07 / 10</span><span class="scat">Brand &amp; Design</span></div>
+            <h2>Branding</h2>
+            <p class="stag">An identity people remember.</p>
+            <p class="sds">Strategy, voice, print brochures, hoardings, and visual systems that stay consistent everywhere.</p>
+            <div class="tags"><span>Brand Guidelines</span><span>Print &amp; Brochures</span><span>Outdoor Hoardings</span><span>Packaging</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='branding' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=Branding">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="mkt">
+          <div>
+            <div class="stop"><span class="snum">08 / 10</span><span class="scat">Growth &amp; Ads</span></div>
+            <h2>SEO</h2>
+            <p class="stag">Be found when customers search.</p>
+            <p class="sds">Technical fixes, schema, content and local SEO that lift your rankings across Kerala, India and global markets.</p>
+            <div class="tags"><span>Technical SEO</span><span>Local Search</span><span>On-Page Content</span><span>Rank Tracking</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='seo' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=SEO">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="mkt">
+          <div>
+            <div class="stop"><span class="snum">09 / 10</span><span class="scat">Growth &amp; Ads</span></div>
+            <h2>Google Ads</h2>
+            <p class="stag">Paid search that pays back.</p>
+            <p class="sds">Targeted Search, Display, and Shopping campaigns tuned for conversions and measurable return on ad spend.</p>
+            <div class="tags"><span>Search &amp; Display</span><span>Conversion Tracking</span><span>Landing Pages</span><span>ROI Reporting</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='google-ads' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=Google+Ads">Get quote ↗</a>
+          </div>
+        </article>
+
+        <article class="scard" data-cat="des">
+          <div>
+            <div class="stop"><span class="snum">10 / 10</span><span class="scat">Brand &amp; Design</span></div>
+            <h2>Logo Design</h2>
+            <p class="stag">Timeless marks that work everywhere.</p>
+            <p class="sds">Distinctive logos delivered in every vector, print, dark/light, and digital format you need.</p>
+            <div class="tags"><span>Custom Concepts</span><span>Vector Files</span><span>Brand Marks</span><span>Stationery Kit</span></div>
+          </div>
+          <div class="sfoot">
+            <a class="btn" href="{% url 'service_detail' slug='logo-design' %}">Explore ↗</a>
+            <a class="slink" href="{% url 'contact' %}?service=Logo+Design">Get quote ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="eb">Engagement Models</span>
+        <h2>Flexible ways to work with us</h2>
+      </div>
+      <div class="models">
+        <div class="mcard"><b>01 · Fixed Scope</b><h3>Turnkey Project</h3><p>Ideal for websites, mobile apps, branding kits, or e-commerce launches with clearly defined deliverables, milestones, and budget.</p></div>
+        <div class="mcard"><b>02 · Retainer</b><h3>Growth Partner</h3><p>Ongoing SEO, Google Ads, social media, and continuous feature improvements to keep your pipeline growing every month.</p></div>
+        <div class="mcard"><b>03 · Dedicated</b><h3>Extended Product Team</h3><p>Embed our engineers and designers directly into your roadmap for long-term custom software, AI, and ERP evolution.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:10px">
+    <div class="wrap">
+      <div class="cta-box">
+        <span class="eb">Get in touch</span>
+        <h2>A universe of possibilities. Let us build yours.</h2>
+        <p class="lead">Tell us about your idea and our team in Kollam and Abu Dhabi will take it from concept to launch.</p>
+        <div class="row">
+          <a class="btn" href="{% url 'contact' %}">Start a project ↗</a>
+          <a class="btn g" href="https://wa.me/919037374266" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn g" href="{% url 'portfolio' %}">See projects</a>
+        </div>
+        <div class="info">
+          <div><b>India</b>2nd Floor, Velayudha Mansion, SN College Junction, Kollam, Kerala - 691001</div>
+          <div><b>UAE</b>M26, Mussafah, Abu Dhabi, United Arab Emirates</div>
+          <div><b>Contact</b><a href="tel:+919037374266">+91 9037374266</a><br><a href="mailto:info@inspirezesttechnologies.com">info@inspirezesttechnologies.com</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Copyright © <span id="yr">2026</span> All rights reserved | InspireZest Technologies Pvt Ltd</footer>
+
+<script>
+const fbtns = document.querySelectorAll(".fbtn"), scards = document.querySelectorAll(".scard");
+fbtns.forEach((b) => b.addEventListener("click", () => {
+  fbtns.forEach((x) => x.classList.remove("on"));
+  b.classList.add("on");
+  const f = b.dataset.f;
+  scards.forEach((c) => c.classList.toggle("hide", f !== "all" && c.dataset.cat !== f));
+}));
+document.getElementById("yr").textContent = Math.max(2026, new Date().getFullYear());
+</script>
+
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+// --- 1. THREE.JS RENDERER & STUDIO LIGHTING (Matching index.html) ---
+const canvas = document.getElementById("webgl-canvas");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "high-performance" });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.15;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 100);
+camera.position.set(0, 0, 6.8);
+
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.035).texture;
+pmrem.dispose();
+
+scene.add(new THREE.AmbientLight(0xffffff, 0.88));
+const keyLight = new THREE.DirectionalLight(0xffffff, 2.25); keyLight.position.set(3.5, 5.5, 5.0); scene.add(keyLight);
+const purpleRim = new THREE.DirectionalLight(0xa13fe8, 2.1); purpleRim.position.set(-5.0, 2.0, 1.5); scene.add(purpleRim);
+const blueRim = new THREE.DirectionalLight(0x009dff, 2.2); blueRim.position.set(5.0, -0.5, 2.0); scene.add(blueRim);
+
+// --- 2. FULL-BODY 3D EVE ROBOT COMPANION ---
+const robotGroup = new THREE.Group(); scene.add(robotGroup);
+const headGroup = new THREE.Group(); headGroup.position.set(0, 0.72, 0); robotGroup.add(headGroup);
+const bodyGroup = new THREE.Group(); robotGroup.add(bodyGroup);
+const whiteGlossMat = new THREE.MeshPhysicalMaterial({ color: 0xf8fafc, roughness: 0.12, metalness: 0.05, clearcoat: 1.0, clearcoatRoughness: 0.04, envMapIntensity: 1.38 });
+
+function deformHeadPoint(x, y, z) { x *= 1.05; if (y > 0) y *= 0.88; else { y *= 0.72; x *= 1 + Math.abs(y) * 0.06; } z *= 0.88; return { x, y, z }; }
+const headMat = whiteGlossMat.clone();
+headMat.onBeforeCompile = (shader) => {
+  shader.vertexShader = shader.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vHeadLocal;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvHeadLocal = transformed;");
+  shader.fragmentShader = shader.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vHeadLocal;").replace("#include <color_fragment>", `#include <color_fragment>
+    if (vHeadLocal.z > 0.08) { float vx = vHeadLocal.x / 0.72, arch = 0.45 - 0.07 * (vHeadLocal.x * vHeadLocal.x), vy = (vHeadLocal.y + 0.04) / arch, oval = vx * vx + vy * vy;
+    float visorMask = 1.0 - smoothstep(0.95, 1.0, oval), rimShadow = smoothstep(0.82, 0.99, oval) * visorMask;
+    diffuseColor.rgb = mix(diffuseColor.rgb, mix(vec3(0.012, 0.018, 0.032), vec3(0.0), rimShadow), visorMask); }`)
+    .replace("#include <roughnessmap_fragment>", `#include <roughnessmap_fragment>
+    if (vHeadLocal.z > 0.08) { float vxR = vHeadLocal.x / 0.72, archR = 0.45 - 0.07 * (vHeadLocal.x * vHeadLocal.x), vyR = (vHeadLocal.y + 0.04) / archR;
+    roughnessFactor = mix(roughnessFactor, 0.04, 1.0 - smoothstep(0.95, 1.0, vxR * vxR + vyR * vyR)); }`);
+};
+const headGeo = new THREE.SphereGeometry(0.84, 64, 64), hPos = headGeo.attributes.position;
+for (let i = 0; i < hPos.count; i++) { const p = deformHeadPoint(hPos.getX(i), hPos.getY(i), hPos.getZ(i)); hPos.setXYZ(i, p.x, p.y, p.z); }
+headGeo.computeVertexNormals(); headGroup.add(new THREE.Mesh(headGeo, headMat));
+
+const eyeCanvas = document.createElement("canvas"); eyeCanvas.width = 512; eyeCanvas.height = 256;
+const eyeCtx = eyeCanvas.getContext("2d"), eyeTex = new THREE.CanvasTexture(eyeCanvas); eyeTex.colorSpace = THREE.SRGBColorSpace;
+const eyePatchGeo = new THREE.SphereGeometry(0.846, 48, 32, Math.PI * 0.27, Math.PI * 0.46, Math.PI * 0.36, Math.PI * 0.34), epPos = eyePatchGeo.attributes.position;
+for (let i = 0; i < epPos.count; i++) { const p = deformHeadPoint(epPos.getX(i), epPos.getY(i), epPos.getZ(i)); epPos.setXYZ(i, p.x, p.y, p.z + 0.008); }
+eyePatchGeo.computeVertexNormals();
+headGroup.add(new THREE.Mesh(eyePatchGeo, new THREE.MeshBasicMaterial({ map: eyeTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })));
+
+function drawEyes(lookX, lookY, blinkScale) {
+  const w = eyeCanvas.width, h = eyeCanvas.height; eyeCtx.clearRect(0, 0, w, h);
+  const cx = w * 0.5 + lookX * 52, cy = h * 0.52 - lookY * 32;
+  eyeCtx.save();
+  [-1, 1].forEach((side) => {
+    eyeCtx.save(); eyeCtx.translate(cx + side * 82, cy); eyeCtx.rotate(side * -0.15); eyeCtx.scale(1, Math.max(0.06, blinkScale));
+    const g = eyeCtx.createRadialGradient(0, 0, 10, 0, 0, 74); g.addColorStop(0, "rgba(34,211,238,.96)"); g.addColorStop(0.45, "rgba(0,157,255,.72)"); g.addColorStop(1, "rgba(0,157,255,0)");
+    eyeCtx.fillStyle = g; eyeCtx.beginPath(); eyeCtx.ellipse(0, 0, 68, 50, 0, 0, Math.PI * 2); eyeCtx.fill();
+    const c = eyeCtx.createRadialGradient(0, -3, 4, 0, 0, 48); c.addColorStop(0, "#ecfeff"); c.addColorStop(0.5, "#22d3ee"); c.addColorStop(1, "#0284c7");
+    eyeCtx.fillStyle = c; eyeCtx.beginPath(); eyeCtx.ellipse(0, 0, 46, 29, 0, 0, Math.PI * 2); eyeCtx.fill(); eyeCtx.restore();
+  });
+  eyeCtx.globalCompositeOperation = "destination-out"; eyeCtx.fillStyle = "rgba(0,0,0,.26)";
+  for (let y = 0; y < h; y += 6) eyeCtx.fillRect(0, y, w, 1.8);
+  eyeCtx.restore(); eyeTex.needsUpdate = true;
+}
+
+const torsoGeo = new THREE.LatheGeometry([new THREE.Vector2(0,-.26),new THREE.Vector2(.42,-.24),new THREE.Vector2(.68,-.17),new THREE.Vector2(.79,-.13),new THREE.Vector2(.84,-.18),new THREE.Vector2(.82,-.45),new THREE.Vector2(.72,-.92),new THREE.Vector2(.55,-1.36),new THREE.Vector2(.32,-1.68),new THREE.Vector2(.14,-1.81),new THREE.Vector2(0,-1.85)], 56);
+const torsoMesh = new THREE.Mesh(torsoGeo, whiteGlossMat); torsoMesh.scale.set(1.06, 1, 0.86); bodyGroup.add(torsoMesh);
+const armGeo = new THREE.LatheGeometry([new THREE.Vector2(0,0),new THREE.Vector2(.032,.03),new THREE.Vector2(.058,.28),new THREE.Vector2(.105,.72),new THREE.Vector2(.142,1.12),new THREE.Vector2(.125,1.32),new THREE.Vector2(.065,1.42),new THREE.Vector2(0,1.45)], 32);
+armGeo.translate(0, -1.45, 0);
+const leftArm = new THREE.Mesh(armGeo, whiteGlossMat); leftArm.scale.set(0.82, 1, 1.08); leftArm.position.set(-0.95, -0.32, 0.06); leftArm.rotation.z = 0.08; bodyGroup.add(leftArm);
+const rightArm = new THREE.Mesh(armGeo, whiteGlossMat); rightArm.scale.set(0.82, 1, 1.08); rightArm.position.set(0.95, -0.32, 0.06); rightArm.rotation.z = -0.08; bodyGroup.add(rightArm);
+
+// --- 3. PARTICLE BACKDROP ---
+const fxCanvas = document.getElementById("fx-canvas");
+const fxR = new THREE.WebGLRenderer({ canvas: fxCanvas, antialias: false, alpha: true });
+fxR.setPixelRatio(Math.min(window.devicePixelRatio, 1.6)); fxR.setSize(window.innerWidth, window.innerHeight);
+const fxScene = new THREE.Scene(), fxCam = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 100);
+fxCam.position.set(0, 0, 6.8);
+
+const NP = window.innerWidth < 768 ? 10000 : 24000, TAU = Math.PI * 2, fxGeo = new THREE.BufferGeometry();
+{
+  const T0 = new Float32Array(NP * 3), T1 = new Float32Array(NP * 3), Rn = new Float32Array(NP);
+  const rnd = Math.random, gs = () => (rnd() + rnd() + rnd() - 1.5) / 1.5;
+  for (let i = 0; i < NP; i++) {
+    const k = i * 3; Rn[i] = rnd();
+    const rr = 0.7 + Math.pow(rnd(), 0.8) * 5.5, a0 = rnd() * TAU;
+    T0[k] = Math.cos(a0) * rr; T0[k + 1] = Math.sin(a0) * rr * 0.75; T0[k + 2] = -9 + rnd() * 12;
+    const r = Math.pow(rnd(), 0.72) * 5.0, a = (i % 3) * TAU / 3 + r * 0.95 + gs() * 0.4 / (0.5 + r * 0.35);
+    const gy = gs() * 0.12 * (1.2 - r / 6), gx = Math.cos(a) * r, gz = Math.sin(a) * r, tl = -1.0;
+    T1[k] = gx; T1[k + 1] = gy * Math.cos(tl) - gz * Math.sin(tl); T1[k + 2] = gy * Math.sin(tl) + gz * Math.cos(tl);
+  }
+  fxGeo.setAttribute("position", new THREE.BufferAttribute(T0, 3));
+  fxGeo.setAttribute("aT0", new THREE.BufferAttribute(T0, 3));
+  fxGeo.setAttribute("aT1", new THREE.BufferAttribute(T1, 3));
+  fxGeo.setAttribute("aRand", new THREE.BufferAttribute(Rn, 1));
+}
+const fxMat = new THREE.ShaderMaterial({
+  transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+  uniforms: { uTime: { value: 0 }, uMix: { value: 0 }, uAlpha: { value: 0 }, uSize: { value: 2.0 }, uPR: { value: Math.min(window.devicePixelRatio, 1.6) }, uMouse: { value: new THREE.Vector2(99, 99) } },
+  vertexShader: `attribute vec3 aT0, aT1; attribute float aRand; uniform float uTime, uMix, uSize, uPR, uAlpha; uniform vec2 uMouse; varying vec3 vCol; varying float vA;
+    vec3 rotY(vec3 p, float a){float c=cos(a),s=sin(a);return vec3(c*p.x+s*p.z,p.y,-s*p.x+c*p.z);}
+    void main(){ vec3 p0 = aT0; p0.z = mod(p0.z + 9.0 + uTime * (0.45 + aRand), 12.0) - 9.0;
+    vec3 p = mix(p0, rotY(aT1, uTime * 0.12), uMix);
+    vec2 d = p.xy - uMouse; float k = exp(-dot(d,d)*1.3); p.xy += normalize(d+1e-4)*k*0.42; p.z += k*0.35;
+    vec4 mv = modelViewMatrix * vec4(p, 1.0); gl_Position = projectionMatrix * mv;
+    gl_PointSize = uSize * uPR * (0.55 + aRand * 1.1) * (6.0 / -mv.z);
+    float g = clamp(0.5 + 0.5 * p.x / 3.6 + (aRand - 0.5) * 0.28, 0.0, 1.0);
+    vCol = g < 0.5 ? mix(vec3(1.0,.30,.52), vec3(.64,.26,.93), g*2.0) : mix(vec3(.64,.26,.93), vec3(0.0,.62,1.0), g*2.0-1.0);
+    vA = uAlpha * (0.36 + 0.48 * aRand); }`,
+  fragmentShader: `varying vec3 vCol; varying float vA; void main(){ float d = length(gl_PointCoord - 0.5); if(d>0.5) discard; gl_FragColor = vec4(vCol, smoothstep(0.5,0.0,d)*vA); }`
+});
+const fxPts = new THREE.Points(fxGeo, fxMat); fxPts.frustumCulled = false; fxScene.add(fxPts);
+
+let scrollRatio = 0;
+function onScroll() {
+  const vh = window.innerHeight, max = Math.max(1, document.documentElement.scrollHeight - vh);
+  scrollRatio = window.scrollY / max;
+  document.getElementById("hdr").classList.toggle("s", window.scrollY > 30);
+  document.getElementById("sp").style.width = (scrollRatio * 100) + "%";
+}
+window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+const pointerNDC = new THREE.Vector2(0, 0);
+let pointerActive = false, nextBlink = 2.2, blinkP = -1, eyeX = 0, eyeY = 0, prevX = 0, prevY = 0;
+window.addEventListener("pointermove", (e) => { pointerNDC.x = (e.clientX / window.innerWidth) * 2 - 1; pointerNDC.y = -(e.clientY / window.innerHeight) * 2 + 1; pointerActive = true; }, { passive: true });
+window.addEventListener("resize", () => {
+  camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight);
+  fxCam.aspect = camera.aspect; fxCam.updateProjectionMatrix(); fxR.setSize(window.innerWidth, window.innerHeight);
+});
+
+const clock = new THREE.Clock();
+robotGroup.position.set(2.4, -1.0, 1.35);
+robotGroup.scale.setScalar(0.31);
+
+function animate() {
+  requestAnimationFrame(animate);
+  const delta = Math.min(clock.getDelta(), 0.05), t = clock.elapsedTime, isMob = window.innerWidth < 768;
+  const halfH = 6.8 * Math.tan((36 * Math.PI) / 360), halfW = halfH * camera.aspect;
+
+  fxMat.uniforms.uTime.value = t;
+  fxMat.uniforms.uMix.value += (scrollRatio - fxMat.uniforms.uMix.value) * Math.min(1, delta * 3);
+  fxMat.uniforms.uAlpha.value = Math.min(1, t / 1.2) * 0.85;
+  if (pointerActive) fxMat.uniforms.uMouse.value.set(pointerNDC.x * halfW, pointerNDC.y * halfH);
+  fxR.render(fxScene, fxCam);
+
+  purpleRim.position.x = -5.0 + (pointerActive ? pointerNDC.x * 1.5 : 0);
+  blueRim.position.x = 5.0 + (pointerActive ? pointerNDC.x * 1.5 : 0);
+
+  const tx = THREE.MathUtils.clamp(pointerActive ? pointerNDC.x * halfW + (isMob ? 0 : 0.48) : halfW * 0.72, -halfW + 0.45, halfW - 0.45);
+  const ty = THREE.MathUtils.clamp(pointerActive ? pointerNDC.y * halfH - 0.04 : -halfH * 0.48, -halfH + 0.68, halfH - 0.35) + Math.sin(t * 2.4) * 0.035;
+  robotGroup.position.x = THREE.MathUtils.lerp(robotGroup.position.x, tx, delta * 4.8);
+  robotGroup.position.y = THREE.MathUtils.lerp(robotGroup.position.y, ty, delta * 4.8);
+  robotGroup.scale.setScalar(isMob ? 0.25 : 0.31);
+
+  const vx = (robotGroup.position.x - prevX) / Math.max(delta, 0.001), vy = (robotGroup.position.y - prevY) / Math.max(delta, 0.001);
+  prevX = robotGroup.position.x; prevY = robotGroup.position.y;
+  const roll = THREE.MathUtils.clamp(-vx * 0.045, -0.28, 0.28), pitch = THREE.MathUtils.clamp(-vy * 0.035, -0.2, 0.2);
+
+  const cX = pointerActive ? pointerNDC.x * halfW : 0, cY = pointerActive ? pointerNDC.y * halfH : 0;
+  const gx = pointerActive ? THREE.MathUtils.clamp((cX - robotGroup.position.x) / 1.4, -1, 1) : 0;
+  const gy = pointerActive ? THREE.MathUtils.clamp((cY - robotGroup.position.y) / 1.2, -1, 1) : 0;
+  eyeX = THREE.MathUtils.lerp(eyeX, gx, delta * 9); eyeY = THREE.MathUtils.lerp(eyeY, gy, delta * 9);
+  headGroup.rotation.y = THREE.MathUtils.lerp(headGroup.rotation.y, eyeX * 0.36, delta * 5.5);
+  headGroup.rotation.x = THREE.MathUtils.lerp(headGroup.rotation.x, -eyeY * 0.24 + pitch, delta * 5.5);
+  headGroup.rotation.z = THREE.MathUtils.lerp(headGroup.rotation.z, -eyeX * 0.07 + roll * 0.5, delta * 4.5);
+  bodyGroup.rotation.z = THREE.MathUtils.lerp(bodyGroup.rotation.z, roll, delta * 4.5);
+
+  if (t >= nextBlink && blinkP < 0) { blinkP = 0; nextBlink = t + 2.5 + Math.random() * 2.8; }
+  let bScale = 1;
+  if (blinkP >= 0) { blinkP += delta * 5.6; if (blinkP >= 1) blinkP = -1; else bScale = 1 - Math.sin(blinkP * Math.PI) * 0.94; }
+  drawEyes(eyeX, eyeY, bScale);
+  renderer.render(scene, camera);
+}
+animate();
+</script>
+</body>
+</html>

@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Best Ecommerce and Web Development Company in Kollam, Kerala | InspireZest Technologies</title>
+<meta name="description" content="InspireZest Technologies: web development, mobile apps, e-commerce, ERP, digital marketing, SEO and branding company in Kollam, Kerala.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--p:#a13fe8;--b:#009dff;--pk:#ff4d8d;--ink:#fff;--mut:#b4bccb}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:#030208}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:#030208;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.num,.logo,nav a{font-family:Montserrat,sans-serif}
+::selection{background:rgba(161,63,232,.55)}::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:#06040d}::-webkit-scrollbar-thumb{background:linear-gradient(var(--p),var(--b));border-radius:9px}
+#fx-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#webgl-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+#sp{position:fixed;top:0;left:0;height:2px;width:0;z-index:60;background:linear-gradient(90deg,var(--pk),var(--p),var(--b))}
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,56px);height:68px;transition:.3s}
+header.s{background:rgba(3,2,8,.62);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+.logo{font-weight:800;font-size:18px;letter-spacing:.02em;text-decoration:none;color:#fff}.logo span{background:linear-gradient(90deg,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:fixed;top:16px;right:clamp(12px,3vw,40px);z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:1px;padding:0;background:none;animation:mnu .7s .25s cubic-bezier(.2,.8,.2,1) both}
+@keyframes mnu{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+nav a{display:inline-flex;align-items:center;gap:6px;font:500 14px "Plus Jakarta Sans";text-transform:lowercase;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.65);text-decoration:none;padding:4px 0;transition:.2s}
+nav a::after{content:"↗";font-size:12px;transition:.25s}nav a:hover{color:#d8b4fe}nav a:hover::after{transform:translate(2px,-2px)}
+.cta-s{font:700 10px Montserrat;letter-spacing:.2em;text-transform:uppercase;color:#fff;text-decoration:none;padding:10px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);backdrop-filter:blur(10px);transition:.3s}.cta-s:hover{background:linear-gradient(90deg,var(--p),var(--b));border-color:transparent}
+
+main{position:relative;z-index:10}
+section{position:relative}
+.scene{min-height:130vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 24px}
+.ctr{max-width:880px;margin:auto}
+.eb{font:800 11px Montserrat;letter-spacing:.26em;text-transform:uppercase;background:linear-gradient(90deg,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2.big{font-size:clamp(30px,5vw,64px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin:16px 0 20px}
+.lead{color:var(--mut);font-size:clamp(14px,1.4vw,17px);line-height:1.75;max-width:640px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:99px;font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;text-decoration:none;background:linear-gradient(90deg,var(--p),var(--b));box-shadow:0 10px 34px rgba(161,63,232,.38);transition:.3s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,157,255,.5)}
+.btn.g{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.24);backdrop-filter:blur(10px)}.btn.g:hover{background:rgba(255,255,255,.14)}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+#hero{min-height:100vh;display:flex;align-items:flex-end;justify-content:center;padding:0 24px 38px;text-align:center}
+.hc{max-width:640px}.pill{display:inline-block;padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);backdrop-filter:blur(10px);font:700 10px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:#d6dbe6}
+#hero h1{font-size:clamp(22px,3.2vw,42px);font-weight:600;line-height:1.18;letter-spacing:-.02em;margin:14px 0 10px}#hero h1 em{font-style:normal;background:linear-gradient(90deg,#ff7aa8,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+#hero p{color:var(--mut);font-size:14px;line-height:1.7}
+.stats{display:flex;justify-content:center;gap:clamp(24px,6vw,72px);margin-top:36px;flex-wrap:wrap}.stats b{display:block;font:800 clamp(34px,5vw,56px) Montserrat;background:linear-gradient(90deg,#ff7aa8,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}.stats span{font:600 11px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+#services{height:140vh;scroll-snap-align:start}html{scroll-snap-type:y proximity}.sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.sv{position:absolute;left:50%;top:50%;width:min(780px,90vw);text-align:center;transform:translate(-50%,-46%);opacity:0;filter:blur(10px);pointer-events:none;transition:opacity .55s,transform .55s,filter .55s}
+.sv.on{opacity:1;transform:translate(-50%,-50%);filter:none;pointer-events:auto}
+.sv .num{font-weight:700;font-size:12px;letter-spacing:.3em;color:#aab3c5}.sv h2{font-size:clamp(40px,8vw,108px);line-height:1;letter-spacing:-.04em;font-weight:800;margin:14px 0 14px;color:#fff;text-shadow:0 0 50px rgba(161,63,232,.55);perspective:600px}
+.sv h2 .l{display:inline-block;opacity:0;transform:translateY(70%) rotateX(-80deg);filter:blur(10px)}.sv h2 .w{display:inline-block;white-space:nowrap}
+.sv.on h2 .l{animation:lrise .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*42ms + .1s)}@keyframes lrise{to{opacity:1;transform:none;filter:none}}
+.sv .num,.sv .tag,.sv .ds,.sv .btn{opacity:0}.sv.on .num{animation:fup .7s .05s both}.sv.on .tag{animation:fup .7s .5s both}.sv.on .ds{animation:fup .7s .65s both}.sv.on .btn{animation:fup .7s .8s both}@keyframes fup{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.sv.on::before{content:"";position:absolute;left:50%;top:44%;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;border:1px solid rgba(192,132,252,.45);box-shadow:0 0 60px rgba(161,63,232,.25) inset;animation:ringp 2.4s ease-out forwards;pointer-events:none}@keyframes ringp{from{transform:scale(.3);opacity:.9}to{transform:scale(2.1);opacity:0}}
+.sv .tag{font:italic 500 clamp(18px,2.4vw,28px) "Plus Jakarta Sans";color:#fff;margin-bottom:10px}.sv .ds{color:var(--mut);font-size:14px;line-height:1.7;max-width:520px;margin:0 auto 24px}
+.sbar{position:absolute;left:clamp(24px,6vw,96px);right:clamp(24px,6vw,96px);bottom:34px;display:flex;gap:6px}.seg{flex:1;height:14px;background:none;border:0;cursor:pointer;padding:5px 0}.seg i{display:block;position:relative;overflow:hidden;height:3px;border-radius:9px;background:rgba(255,255,255,.2)}
+.seg.on i{background:linear-gradient(90deg,var(--pk),var(--p),var(--b))}.seg.cur i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--pk),var(--p),var(--b));transform-origin:left;animation:fill 3.6s linear forwards}@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.scue{position:absolute;bottom:60px;left:0;right:0;text-align:center;font:700 10px Montserrat;letter-spacing:.24em;text-transform:uppercase;color:#8b95a8;transition:opacity .4s}
+#portfolio{height:470vh}.pt-h{font:700 clamp(28px,4vw,52px) Montserrat;letter-spacing:-.03em;margin-top:8px;color:#fff}
+.chips3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:40px auto 0;max-width:860px}
+.chip3{padding:20px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(12px);text-align:left;transition:.3s}.chip3:hover{transform:translateY(-5px);border-color:rgba(161,63,232,.6);background:rgba(255,255,255,.09)}
+.chip3 b{display:block;font:700 15px Montserrat;margin-bottom:6px}.chip3 span{color:var(--mut);font-size:13px;line-height:1.5}
+.quote{margin:44px auto 0;max-width:720px}.quote p{font:italic 500 clamp(17px,2vw,24px)/1.55 "Plus Jakarta Sans";min-height:110px;transition:opacity .35s}.quote b{font:700 12px Montserrat;letter-spacing:.2em;text-transform:uppercase;color:#c084fc}
+.info{display:flex;justify-content:center;gap:clamp(20px,4vw,48px);flex-wrap:wrap;margin-top:44px;text-align:left}.info div{max-width:230px;font-size:13px;line-height:1.7;color:var(--mut)}.info b{display:block;font:800 10px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-bottom:6px}.info a{color:inherit;text-decoration:none}.info a:hover{color:#fff}
+footer{position:relative;z-index:10;padding:26px;text-align:center;font-size:12px;color:#8b95a8;border-top:1px solid rgba(255,255,255,.07);background:rgba(3,2,8,.7)}footer a{color:inherit}
+@media(max-width:860px){.cta-s{display:none}.chips3{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.chips3{grid-template-columns:1fr}}
+/* ===== Projects: 3D gallery fly-through ===== */
+#portfolio{height:calc(100vh + 16 * 42vh)}
+.gal{position:sticky;top:0;height:100vh;overflow:hidden;perspective:1100px;perspective-origin:64% 46%}
+.gcorr{position:absolute;inset:0;transform-style:preserve-3d}
+.gf{position:absolute;left:0;top:0;width:var(--w);aspect-ratio:var(--ar);margin:calc(var(--w) / var(--ar) * -0.5) 0 0 calc(var(--w) * -0.5);padding:7px;border-radius:6px;background:linear-gradient(135deg,#d8b4fe,#7c3aed 45%,#009dff);box-shadow:0 40px 100px rgba(0,0,0,.75),0 0 90px rgba(161,63,232,.28);will-change:transform,opacity,filter}
+.gf img{width:100%;height:100%;object-fit:cover;display:block;border-radius:2px}
+.gf.noimg::after{content:attr(data-n);position:absolute;inset:7px;display:grid;place-items:center;text-align:center;padding:20px;background:linear-gradient(135deg,#1b1230,#0b2a4a);color:#fff;font:700 22px Montserrat;border-radius:2px}
+.gvig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 64% 46%,transparent 28%,rgba(3,2,8,.82) 100%)}
+.gtop{position:absolute;left:clamp(24px,5vw,80px);top:96px;z-index:3}
+.gcap{position:absolute;left:clamp(24px,5vw,80px);bottom:clamp(64px,13vh,130px);width:min(390px,84vw);z-index:3}
+.gcap .gk{font:700 11px Montserrat;letter-spacing:.26em;color:#c084fc}
+.gcap h3{font:italic 500 clamp(32px,4.4vw,60px)/1.04 "Cormorant Garamond",Georgia,serif;color:#fff;margin:10px 0 8px;text-shadow:0 4px 40px rgba(0,0,0,.8)}
+.gcap .gc{font:700 10px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:#38bdf8;margin-bottom:12px}
+.gcap p{color:#c3cad8;font-size:14px;line-height:1.7;max-width:340px}
+.gcap.sw>*{animation:gsw .7s cubic-bezier(.2,.8,.2,1) both}.gcap.sw>*:nth-child(2){animation-delay:.06s}.gcap.sw>*:nth-child(3){animation-delay:.12s}.gcap.sw>*:nth-child(4){animation-delay:.18s}
+@keyframes gsw{from{opacity:0;transform:translateY(16px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.gidx{position:absolute;left:clamp(10px,1.6vw,22px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:7px;z-index:3}
+.gidx i{display:block;width:2px;height:12px;background:rgba(255,255,255,.25);cursor:pointer;transition:.35s;border-radius:2px}.gidx i.on{height:22px;background:linear-gradient(var(--p),var(--b))}
+.ghint{position:absolute;right:clamp(24px,5vw,80px);bottom:34px;font:700 10px Montserrat;letter-spacing:.24em;text-transform:uppercase;color:#8b95a8;z-index:3;transition:opacity .4s}
+@media(max-width:767px){.gcap{bottom:40px;padding:60px 0 0;background:linear-gradient(transparent,rgba(3,2,8,.85) 45%)}.gcap h3{font-size:30px}.gcap p{font-size:12.5px}.gidx{display:none}.gtop{top:84px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head><body>
+<canvas id="fx-canvas" aria-hidden="true"></canvas>
+<canvas id="webgl-canvas" aria-hidden="true"></canvas>
+<div id="sp"></div>
+<header id="hdr"><a class="logo" href="#hero">#INSPIRE<span>ZEST</span></a>
+<nav id="nav">
+  <a href="#hero">home</a>
+  <a href="{% url 'about' %}">about</a>
+  <a href="{% url 'portfolio' %}">portfolio</a>
+  <a href="{% url 'services' %}">services</a>
+  <a href="{% url 'contact' %}">contact us</a>
+</nav>
+</header>
+<main>
+<section id="hero"><div class="hc"><span class="pill">Kollam · Kerala · UAE</span>
+<h1>Technology that turns ideas into <em>digital experiences</em></h1>
+<p>Websites, apps, e-commerce and brand design for businesses that want to stand out.</p>
+<div class="row"><a class="btn" href="{% url 'contact' %}">Start a project ↗</a><a class="btn g" href="#services">Explore services</a></div></div></section>
+
+<section id="about" class="scene"><div class="ctr"><div class="eb">Who we are</div>
+<h2 class="big">A digital studio at the intersection of design and technology</h2>
+<p class="lead">InspireZest Technologies is a software, mobile app, e-commerce and web development company in Kollam, Kerala, building digital products for businesses across India, the UAE and beyond.</p>
+<div class="stats"><div><b data-n="150" data-s="+">0</b><span>Active clients</span></div><div><b data-n="75" data-s="+">0</b><span>Projects done</span></div><div><b data-n="10" data-s="">0</b><span>Services</span></div></div>
+<div class="row"><a class="btn g" href="{% url 'about' %}">About us ↗</a></div></div></section>
+
+<section id="services"><div class="sticky"><div class="sv"><div class="num">01 / 10</div><h2>Web Development</h2><p class="tag">Fast, modern websites built to convert.</p><p class="ds">HTML, CSS, JavaScript, React, Python and Flask: responsive websites and web apps that load fast and look sharp.</p><a class="btn" href="{% url 'service_detail' slug='web-development' %}">Explore ↗</a></div><div class="sv"><div class="num">02 / 10</div><h2>Mobile Apps</h2><p class="tag">Apps people enjoy using.</p><p class="ds">Smooth, secure Android and iOS apps, from idea to app-store launch.</p><a class="btn" href="{% url 'service_detail' slug='mobile-apps' %}">Explore ↗</a></div><div class="sv"><div class="num">03 / 10</div><h2>Software Development</h2><p class="tag">Tailored tools that fit how you work.</p><p class="ds">Custom software that replaces manual steps with reliable, secure systems.</p><a class="btn" href="{% url 'service_detail' slug='software-development' %}">Explore ↗</a></div><div class="sv"><div class="num">04 / 10</div><h2>ERP Systems</h2><p class="tag">One connected system for the business.</p><p class="ds">Inventory, accounts, HR and sales in one place, with live analytics.</p><a class="btn" href="{% url 'service_detail' slug='erp-systems' %}">Explore ↗</a></div><div class="sv"><div class="num">05 / 10</div><h2>E-Commerce</h2><p class="tag">Online stores that sell.</p><p class="ds">Fast, secure storefronts with smooth checkout and inventory control.</p><a class="btn" href="{% url 'service_detail' slug='e-commerce' %}">Explore ↗</a></div><div class="sv"><div class="num">06 / 10</div><h2>Digital Marketing</h2><p class="tag">Reach the right people.</p><p class="ds">Search, social and email campaigns that bring qualified leads.</p><a class="btn" href="{% url 'service_detail' slug='digital-marketing' %}">Explore ↗</a></div><div class="sv"><div class="num">07 / 10</div><h2>Branding</h2><p class="tag">An identity people remember.</p><p class="ds">Strategy, voice and visual systems that stay consistent everywhere.</p><a class="btn" href="{% url 'service_detail' slug='branding' %}">Explore ↗</a></div><div class="sv"><div class="num">08 / 10</div><h2>SEO</h2><p class="tag">Be found when customers search.</p><p class="ds">Technical fixes, content and local SEO that lift your rankings.</p><a class="btn" href="{% url 'service_detail' slug='seo' %}">Explore ↗</a></div><div class="sv"><div class="num">09 / 10</div><h2>Google Ads</h2><p class="tag">Paid search that pays back.</p><p class="ds">Targeted campaigns tuned for conversions and measurable return.</p><a class="btn" href="{% url 'service_detail' slug='google-ads' %}">Explore ↗</a></div><div class="sv"><div class="num">10 / 10</div><h2>Logo Design</h2><p class="tag">Timeless marks that work everywhere.</p><p class="ds">Distinctive logos delivered in every format you need.</p><a class="btn" href="{% url 'service_detail' slug='logo-design' %}">Explore ↗</a></div><div class="scue" id="scue">Click a bar to jump</div><div class="sbar"><button class="seg" aria-label="Service 1"><i></i></button><button class="seg" aria-label="Service 2"><i></i></button><button class="seg" aria-label="Service 3"><i></i></button><button class="seg" aria-label="Service 4"><i></i></button><button class="seg" aria-label="Service 5"><i></i></button><button class="seg" aria-label="Service 6"><i></i></button><button class="seg" aria-label="Service 7"><i></i></button><button class="seg" aria-label="Service 8"><i></i></button><button class="seg" aria-label="Service 9"><i></i></button><button class="seg" aria-label="Service 10"><i></i></button></div></div></section>
+
+<!-- PROJECTS: scroll-driven 3D board (cards drop in, tilt, highlight, then flow into a wave) -->
+    <section id="portfolio"><div class="gal">
+<div class="gcorr" id="gcorr"></div><div class="gvig"></div>
+<div class="gtop"><span class="eb">Accomplishments</span><h2 class="pt-h">Our Projects</h2></div>
+<div class="gcap sw" id="gcap"><div class="gk" id="gk"></div><h3 id="gt"></h3><div class="gc" id="gcat"></div><p id="gd"></p></div>
+<div class="gidx" id="gidx"></div><div class="ghint" id="ghint">Scroll to walk through the gallery ↓</div>
+</div></section>
+    
+
+<section id="why" class="scene"><div class="ctr"><div class="eb">Why InspireZest</div>
+<h2 class="big">Built on craft, delivered on time</h2>
+<div class="chips3"><div class="chip3"><b>Expertise</b><span>Skilled professionals across modern technologies.</span></div><div class="chip3"><b>Innovation</b><span>Emerging tech and AI for a lasting edge.</span></div><div class="chip3"><b>Customer-centric</b><span>Solutions shaped around your goals.</span></div><div class="chip3"><b>Transparent</b><span>Clear updates at every milestone.</span></div><div class="chip3"><b>Quality assured</b><span>Rigorous testing before every launch.</span></div><div class="chip3"><b>On time</b><span>Agile delivery that respects deadlines.</span></div></div>
+<div class="quote"><p id="qt"></p><b id="qa"></b></div></div></section>
+
+<section id="contact" class="scene"><div class="ctr"><div class="eb">Get in touch</div>
+<h2 class="big">A universe of possibilities. Let us build yours.</h2>
+<p class="lead">Tell us about your idea and our team in Kollam and Abu Dhabi will take it from concept to launch.</p>
+<div class="row"><a class="btn" href="{% url 'contact' %}">Start a project ↗</a><a class="btn g" href="https://wa.me/919037374266" target="_blank" rel="noopener">WhatsApp us</a></div>
+<div class="info"><div><b>India</b>2nd Floor, Velayudha Mansion, SN College Junction, Kollam, Kerala - 691001</div><div><b>UAE</b>M26, Mussafah, Abu Dhabi, United Arab Emirates</div><div><b>Contact</b><a href="tel:+919037374266">+91 9037374266</a><br><a href="mailto:info@inspirezesttechnologies.com">info@inspirezesttechnologies.com</a></div></div></div></section>
+</main>
+<footer>Copyright © <span id="yr">2026</span> All rights reserved | InspireZest Technologies Pvt Ltd</footer>
+
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+// --- 1. THREE.JS RENDERER & STUDIO LIGHTING (Unchanged Home Setup) ---
+    const canvas = document.getElementById("webgl-canvas");
+    const renderer = new THREE.WebGLRenderer({
+      canvas,
+      antialias: true,
+      alpha: true,
+      powerPreference: "high-performance",
+    });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.15;
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 100);
+    camera.position.set(0, 0.0, 6.8);
+
+    const pmremGenerator = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmremGenerator.fromScene(new RoomEnvironment(), 0.035).texture;
+    pmremGenerator.dispose();
+
+    scene.add(new THREE.AmbientLight(0xffffff, 0.88));
+
+    const keyLight = new THREE.DirectionalLight(0xffffff, 2.25);
+    keyLight.position.set(3.5, 5.5, 5.0);
+    scene.add(keyLight);
+
+    const purpleRim = new THREE.DirectionalLight(0xa13fe8, 2.1);
+    purpleRim.position.set(-5.0, 2.0, 1.5);
+    scene.add(purpleRim);
+
+    const blueRim = new THREE.DirectionalLight(0x009dff, 2.2);
+    blueRim.position.set(5.0, -0.5, 2.0);
+    scene.add(blueRim);
+
+    
+// --- 3. FULL-BODY 3D EVE ROBOT (Unchanged Home Settings) ---
+    const robotGroup = new THREE.Group();
+    scene.add(robotGroup);
+
+    const headGroup = new THREE.Group();
+    headGroup.position.set(0, 0.72, 0);
+    robotGroup.add(headGroup);
+
+    const bodyGroup = new THREE.Group();
+    robotGroup.add(bodyGroup);
+
+    const whiteGlossMat = new THREE.MeshPhysicalMaterial({
+      color: 0xf8fafc,
+      roughness: 0.12,
+      metalness: 0.05,
+      clearcoat: 1.0,
+      clearcoatRoughness: 0.04,
+      envMapIntensity: 1.38,
+    });
+
+    function deformHeadPoint(x, y, z) {
+      x *= 1.05;
+      if (y > 0) {
+        y *= 0.88;
+      } else {
+        y *= 0.72;
+        x *= 1.0 + Math.abs(y) * 0.06;
+      }
+      z *= 0.88;
+      return { x, y, z };
+    }
+
+    const headMat = whiteGlossMat.clone();
+    headMat.onBeforeCompile = (shader) => {
+      shader.vertexShader = shader.vertexShader
+        .replace("#include <common>", "#include <common>\nvarying vec3 vHeadLocal;")
+        .replace("#include <begin_vertex>", "#include <begin_vertex>\nvHeadLocal = transformed;");
+
+      shader.fragmentShader = shader.fragmentShader
+        .replace("#include <common>", "#include <common>\nvarying vec3 vHeadLocal;")
+        .replace(
+          "#include <color_fragment>",
+          `#include <color_fragment>
+          float visorMask = 0.0;
+          if (vHeadLocal.z > 0.08) {
+            float vx = vHeadLocal.x / 0.72;
+            float arch = 0.45 - 0.07 * (vHeadLocal.x * vHeadLocal.x);
+            float vy = (vHeadLocal.y + 0.04) / arch;
+            float oval = vx * vx + vy * vy;
+            visorMask = 1.0 - smoothstep(0.95, 1.0, oval);
+            float rimShadow = smoothstep(0.82, 0.99, oval) * visorMask;
+            vec3 visorCol = mix(vec3(0.012, 0.018, 0.032), vec3(0.0, 0.0, 0.0), rimShadow);
+            diffuseColor.rgb = mix(diffuseColor.rgb, visorCol, visorMask);
+          }`
+        )
+        .replace(
+          "#include <roughnessmap_fragment>",
+          `#include <roughnessmap_fragment>
+          if (vHeadLocal.z > 0.08) {
+            float vxR = vHeadLocal.x / 0.72;
+            float archR = 0.45 - 0.07 * (vHeadLocal.x * vHeadLocal.x);
+            float vyR = (vHeadLocal.y + 0.04) / archR;
+            float vMaskR = 1.0 - smoothstep(0.95, 1.0, vxR * vxR + vyR * vyR);
+            roughnessFactor = mix(roughnessFactor, 0.04, vMaskR);
+          }`
+        );
+    };
+
+    const headGeo = new THREE.SphereGeometry(0.84, 84, 84);
+    const hPos = headGeo.attributes.position;
+    for (let i = 0; i < hPos.count; i++) {
+      const p = deformHeadPoint(hPos.getX(i), hPos.getY(i), hPos.getZ(i));
+      hPos.setXYZ(i, p.x, p.y, p.z);
+    }
+    headGeo.computeVertexNormals();
+
+    const headMesh = new THREE.Mesh(headGeo, headMat);
+    headGroup.add(headMesh);
+
+    const eyeCanvas = document.createElement("canvas");
+    eyeCanvas.width = 512;
+    eyeCanvas.height = 256;
+    const eyeCtx = eyeCanvas.getContext("2d");
+    const eyeTex = new THREE.CanvasTexture(eyeCanvas);
+    eyeTex.colorSpace = THREE.SRGBColorSpace;
+
+    const eyePatchGeo = new THREE.SphereGeometry(0.846, 56, 36, Math.PI * 0.27, Math.PI * 0.46, Math.PI * 0.36, Math.PI * 0.34);
+    const epPos = eyePatchGeo.attributes.position;
+    for (let i = 0; i < epPos.count; i++) {
+      const p = deformHeadPoint(epPos.getX(i), epPos.getY(i), epPos.getZ(i));
+      epPos.setXYZ(i, p.x, p.y, p.z + 0.008);
+    }
+    eyePatchGeo.computeVertexNormals();
+
+    const eyeScreenMat = new THREE.MeshBasicMaterial({
+      map: eyeTex,
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    });
+    const eyeScreenMesh = new THREE.Mesh(eyePatchGeo, eyeScreenMat);
+    headGroup.add(eyeScreenMesh);
+
+    function drawEyes(lookX, lookY, blinkScale, happySquint) {
+      const w = eyeCanvas.width;
+      const h = eyeCanvas.height;
+      eyeCtx.clearRect(0, 0, w, h);
+
+      const cx = w * 0.5 + lookX * 52;
+      const cy = h * 0.52 - lookY * 32;
+      const eyeGap = 82;
+
+      eyeCtx.save();
+      [-1, 1].forEach((side) => {
+        const ex = cx + side * eyeGap;
+        const ey = cy;
+
+        eyeCtx.save();
+        eyeCtx.translate(ex, ey);
+        eyeCtx.rotate(side * -0.15);
+        eyeCtx.scale(1.0, Math.max(0.06, blinkScale));
+
+        const glowGrad = eyeCtx.createRadialGradient(0, 0, 10, 0, 0, 74);
+        glowGrad.addColorStop(0, "rgba(34, 211, 238, 0.96)");
+        glowGrad.addColorStop(0.45, "rgba(0, 157, 255, 0.72)");
+        glowGrad.addColorStop(1, "rgba(0, 157, 255, 0.0)");
+        eyeCtx.fillStyle = glowGrad;
+        eyeCtx.beginPath();
+        eyeCtx.ellipse(0, 0, 68, 50, 0, 0, Math.PI * 2);
+        eyeCtx.fill();
+
+        const coreGrad = eyeCtx.createRadialGradient(0, -3, 4, 0, 0, 48);
+        coreGrad.addColorStop(0, "#ecfeff");
+        coreGrad.addColorStop(0.5, "#22d3ee");
+        coreGrad.addColorStop(1, "#0284c7");
+        eyeCtx.fillStyle = coreGrad;
+        eyeCtx.beginPath();
+        eyeCtx.ellipse(0, 0, 46, 29, 0, 0, Math.PI * 2);
+        eyeCtx.fill();
+
+        if (happySquint > 0.05 && blinkScale > 0.25) {
+          eyeCtx.globalCompositeOperation = "destination-out";
+          eyeCtx.fillStyle = `rgba(0,0,0,${Math.min(0.95, happySquint)})`;
+          eyeCtx.beginPath();
+          eyeCtx.ellipse(0, 27 - happySquint * 10, 52, 24, 0, 0, Math.PI * 2);
+          eyeCtx.fill();
+          eyeCtx.globalCompositeOperation = "source-over";
+        }
+
+        eyeCtx.restore();
+      });
+
+      eyeCtx.globalCompositeOperation = "destination-out";
+      eyeCtx.fillStyle = "rgba(0, 0, 0, 0.26)";
+      for (let y = 0; y < h; y += 6) {
+        eyeCtx.fillRect(0, y, w, 1.8);
+      }
+      eyeCtx.restore();
+
+      eyeTex.needsUpdate = true;
+    }
+
+    const torsoPoints = [
+      new THREE.Vector2(0.0, -0.26),
+      new THREE.Vector2(0.42, -0.24),
+      new THREE.Vector2(0.68, -0.17),
+      new THREE.Vector2(0.79, -0.13),
+      new THREE.Vector2(0.84, -0.18),
+      new THREE.Vector2(0.82, -0.45),
+      new THREE.Vector2(0.72, -0.92),
+      new THREE.Vector2(0.55, -1.36),
+      new THREE.Vector2(0.32, -1.68),
+      new THREE.Vector2(0.14, -1.81),
+      new THREE.Vector2(0.0, -1.85),
+    ];
+    const torsoGeo = new THREE.LatheGeometry(torsoPoints, 72);
+    const torsoMesh = new THREE.Mesh(torsoGeo, whiteGlossMat);
+    torsoMesh.scale.set(1.06, 1.0, 0.86);
+    bodyGroup.add(torsoMesh);
+
+    const armPoints = [
+      new THREE.Vector2(0.0, 0.0),
+      new THREE.Vector2(0.032, 0.03),
+      new THREE.Vector2(0.058, 0.28),
+      new THREE.Vector2(0.105, 0.72),
+      new THREE.Vector2(0.142, 1.12),
+      new THREE.Vector2(0.125, 1.32),
+      new THREE.Vector2(0.065, 1.42),
+      new THREE.Vector2(0.0, 1.45),
+    ];
+    const armGeo = new THREE.LatheGeometry(armPoints, 40);
+    armGeo.translate(0, -1.45, 0);
+
+    const leftArm = new THREE.Mesh(armGeo, whiteGlossMat);
+    leftArm.scale.set(0.82, 1.0, 1.08);
+    leftArm.position.set(-0.95, -0.32, 0.06);
+    leftArm.rotation.z = 0.08;
+    bodyGroup.add(leftArm);
+
+    const rightArm = new THREE.Mesh(armGeo, whiteGlossMat);
+    rightArm.scale.set(0.82, 1.0, 1.08);
+    rightArm.position.set(0.95, -0.32, 0.06);
+    rightArm.rotation.z = -0.08;
+    bodyGroup.add(rightArm);
+
+    const shadowCanvas = document.createElement("canvas");
+    shadowCanvas.width = 256;
+    shadowCanvas.height = 256;
+    const sCtx = shadowCanvas.getContext("2d");
+    const sGrad = sCtx.createRadialGradient(128, 128, 6, 128, 128, 124);
+    sGrad.addColorStop(0, "rgba(0, 157, 255, 0.28)");
+    sGrad.addColorStop(0.45, "rgba(161, 63, 232, 0.14)");
+    sGrad.addColorStop(1, "rgba(255, 255, 255, 0)");
+    sCtx.fillStyle = sGrad;
+    sCtx.fillRect(0, 0, 256, 256);
+    const shadowTex = new THREE.CanvasTexture(shadowCanvas);
+
+    const floorShadowMat = new THREE.MeshBasicMaterial({
+      map: shadowTex,
+      transparent: true,
+      opacity: 0.9,
+      depthWrite: false,
+    });
+    const floorShadow = new THREE.Mesh(new THREE.PlaneGeometry(2.3, 0.72), floorShadowMat);
+    floorShadow.position.set(0, -2.06, -0.15);
+    robotGroup.add(floorShadow);
+
+    
+
+    // ================= PARTICLE SCENES (full-screen, scroll-driven) =================
+    const fxCanvas = document.getElementById("fx-canvas");
+    const fxR = new THREE.WebGLRenderer({ canvas: fxCanvas, antialias: false, alpha: true });
+    fxR.setPixelRatio(Math.min(window.devicePixelRatio, 1.6));
+    fxR.setSize(window.innerWidth, window.innerHeight);
+    const fxScene = new THREE.Scene();
+    const fxCam = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 100);
+    fxCam.position.set(0, 0, 6.8);
+    const NP = window.innerWidth < 768 ? 14000 : 38000, TAU = Math.PI * 2;
+    const fxGeo = new THREE.BufferGeometry();
+    {
+      const T = [0, 1, 2, 3, 4, 5].map(() => new Float32Array(NP * 3)), Rn = new Float32Array(NP);
+      const rnd = Math.random, gs = () => (rnd() + rnd() + rnd() - 1.5) / 1.5;
+      for (let i = 0; i < NP; i++, 0) {
+        const k = i * 3; Rn[i] = rnd();
+        let a = rnd() * TAU, r = 1.7 + gs() * 0.05 + gs() * 0.2 * rnd();                 // 0 ring
+        T[0][k] = Math.cos(a) * r; T[0][k + 1] = Math.sin(a) * r + 0.15; T[0][k + 2] = gs() * 0.25;
+        const u = rnd() * 2 - 1, w = (rnd() - 0.5) * 1.6, tw = u * 5.5, h = u * 3.2;       // 1 twisted ribbon
+        T[1][k] = Math.sin(h * 1.1) * 0.55 + w * Math.cos(tw); T[1][k + 1] = h; T[1][k + 2] = w * Math.sin(tw);
+        const rr = 0.7 + Math.pow(rnd(), 0.8) * 5.5; a = rnd() * TAU;                      // 2 tunnel / starfield
+        T[2][k] = Math.cos(a) * rr; T[2][k + 1] = Math.sin(a) * rr * 0.75; T[2][k + 2] = -9 + rnd() * 12;
+        T[3][k] = (rnd() * 2 - 1) * 7.5; T[3][k + 1] = -1.3; T[3][k + 2] = (rnd() * 2 - 1) * 5.5 - 0.5;   // 3 wave landscape
+        r = 0.95 + Math.pow(rnd(), 1.5) * 5.6; a = rnd() * TAU + r * 1.15;                 // 4 vortex / black hole
+        T[4][k] = Math.cos(a) * r; T[4][k + 1] = Math.sin(a) * r * 0.62; T[4][k + 2] = -r * 0.22 + gs() * 0.12 * r;
+        r = Math.pow(rnd(), 0.72) * 5.0; a = (i % 3) * TAU / 3 + r * 0.95 + gs() * 0.4 / (0.5 + r * 0.35); // 5 galaxy
+        const gy = gs() * 0.12 * (1.2 - r / 6), gx = Math.cos(a) * r, gz = Math.sin(a) * r, tl = -1.0;
+        T[5][k] = gx; T[5][k + 1] = gy * Math.cos(tl) - gz * Math.sin(tl); T[5][k + 2] = gy * Math.sin(tl) + gz * Math.cos(tl);
+      }
+      fxGeo.setAttribute("position", new THREE.BufferAttribute(T[0], 3));
+      T.forEach((arr, n) => fxGeo.setAttribute("aT" + n, new THREE.BufferAttribute(arr, 3)));
+      fxGeo.setAttribute("aRand", new THREE.BufferAttribute(Rn, 1));
+    }
+    const fxMat = new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+      uniforms: { uTime: { value: 0 }, uScene: { value: 0 }, uAlpha: { value: 0 }, uSize: { value: 2.1 }, uPR: { value: Math.min(window.devicePixelRatio, 1.6) }, uScale: { value: 1 }, uMouse: { value: new THREE.Vector2(99, 99) } },
+      vertexShader: `
+        attribute vec3 aT0, aT1, aT2, aT3, aT4, aT5; attribute float aRand;
+        uniform float uTime, uScene, uSize, uPR, uScale, uAlpha; uniform vec2 uMouse;
+        varying vec3 vCol; varying float vA;
+        vec3 rotY(vec3 p, float a) { float c = cos(a), s = sin(a); return vec3(c * p.x + s * p.z, p.y, -s * p.x + c * p.z); }
+        vec3 rotZ(vec3 p, float a) { float c = cos(a), s = sin(a); return vec3(c * p.x - s * p.y, s * p.x + c * p.y, p.z); }
+        float hat(float k) { return smoothstep(0.0, 1.0, clamp(1.0 - abs(uScene - k), 0.0, 1.0)); }
+        void main() {
+          float w0 = hat(0.0), w1 = hat(1.0), w2 = hat(2.0), w3 = hat(3.0), w4 = hat(4.0), w5 = hat(5.0);
+          float ws = w0 + w1 + w2 + w3 + w4 + w5 + 1e-4;
+          vec3 p0 = aT0; p0.xy -= vec2(0.0, 0.15); p0 = rotZ(p0, uTime * (0.10 + aRand * 0.22)); p0.xy += vec2(0.0, 0.15); p0.z += sin(uTime * 1.4 + aRand * 40.0) * 0.04;
+          vec3 p1 = rotY(aT1, uTime * 0.45);
+          vec3 p2 = aT2; p2.z = mod(p2.z + 9.0 + uTime * (0.5 + aRand), 12.0) - 9.0;
+          vec3 p3 = aT3; p3.y += sin(p3.x * 1.1 + uTime * 0.9) * 0.4 * (0.5 + 0.5 * aRand) + cos(p3.z * 1.3 + uTime * 0.7) * 0.34;
+          vec3 p4 = rotZ(aT4, -uTime * (0.22 + 0.5 / (0.6 + length(aT4.xy) * 0.7)));
+          vec3 p5 = rotY(aT5, uTime * 0.12);
+          vec3 p = (p0 * w0 + p1 * w1 + p2 * w2 + p3 * w3 + p4 * w4 + p5 * w5) / ws;
+          float rest = max(max(max(w0, w1), max(w2, w3)), max(w4, w5));
+          vec3 dir = vec3(sin(aRand * 43.1), cos(aRand * 71.7), sin(aRand * 17.3));
+          p += dir * pow(1.0 - rest, 2.0) * 5.0;
+          p *= uScale;
+          vec2 d = p.xy - uMouse; float k = exp(-dot(d, d) * 1.3);
+          p.xy += normalize(d + 1e-4) * k * 0.42; p.z += k * 0.35;
+          vec4 mv = modelViewMatrix * vec4(p, 1.0);
+          gl_Position = projectionMatrix * mv;
+          gl_PointSize = uSize * uPR * (0.55 + aRand * 1.15) * (6.0 / -mv.z);
+          float g = clamp(0.5 + 0.5 * p.x / (3.6 * max(uScale, 0.3)) + (aRand - 0.5) * 0.28 + 0.12 * sin(uScene * 1.3), 0.0, 1.0);
+          vec3 pink = vec3(1.0, 0.30, 0.52), pur = vec3(0.64, 0.26, 0.93), blu = vec3(0.0, 0.62, 1.0);
+          vCol = g < 0.5 ? mix(pink, pur, g * 2.0) : mix(pur, blu, g * 2.0 - 1.0);
+          float core = exp(-length(p.xy / max(uScale, 0.3)) * 1.1) * (w4 + w5);
+          vCol += vec3(core * 1.3, core * 1.0, core * 1.4);
+          vA = uAlpha * (0.5 + 0.5 * aRand) * (1.0 - 0.45 * pow(1.0 - rest, 1.5));
+        }`,
+      fragmentShader: `
+        varying vec3 vCol; varying float vA;
+        void main() { float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard; gl_FragColor = vec4(vCol, smoothstep(0.5, 0.0, d) * vA); }`,
+    });
+    const fxPts = new THREE.Points(fxGeo, fxMat); fxPts.frustumCulled = false; fxScene.add(fxPts);
+
+    // ================= PAGE STATE: scenes, services, counters, testimonials =================
+    const clamp01 = (v) => Math.max(0, Math.min(1, v));
+    const secIds = ["hero", "about", "services", "portfolio", "why", "contact"];
+    const secEls = secIds.map((id) => document.getElementById(id));
+    let sceneTarget = 0, sceneCur = 0, svCur = -1;
+    const slides = [...document.querySelectorAll(".sv")], segs = [...document.querySelectorAll(".seg")], scue = document.getElementById("scue"), svSec = document.getElementById("services");
+    function pageState() {
+      const vh = window.innerHeight, y = window.scrollY, ym = y + vh * 0.5;
+      for (let k = 0; k < 6; k++) {
+        const r = secEls[k].getBoundingClientRect(), T = r.top + y, H = r.height;
+        if (ym < T + H || k === 5) { const L = Math.min(vh * 0.9, H * 0.5); sceneTarget = k < 5 ? k + clamp01((ym - (T + H - L)) / L) : 5; break; }
+      }
+      document.getElementById("hdr").classList.toggle("s", y > 30);
+      document.getElementById("sp").style.width = (y / Math.max(1, document.documentElement.scrollHeight - vh)) * 100 + "%";
+    }
+    // ---- Services: auto-play with effects when the section is entered (not scroll-driven) ----
+    slides.forEach((s) => { const h = s.querySelector("h2"), words = h.textContent.trim().split(" "); let n = 0; h.textContent = ""; words.forEach((w, wi) => { const ws = document.createElement("span"); ws.className = "w"; [...w].forEach((ch) => { const l = document.createElement("span"); l.className = "l"; l.style.setProperty("--i", n++); l.textContent = ch; ws.appendChild(l); }); h.appendChild(ws); if (wi < words.length - 1) h.appendChild(document.createTextNode(" ")); }); });
+    const SV_MS = 3600; let svTimer = null, svOn = false, svHover = false;
+    function showSv(i, restart) {
+      svCur = i;
+      if (restart) { slides.forEach((s) => s.classList.remove("on")); void svSec.offsetWidth; }
+      slides.forEach((s, k) => s.classList.toggle("on", k === i));
+      segs.forEach((s, k) => { s.classList.toggle("on", k < i); s.classList.remove("cur"); if (k === i) { void s.offsetWidth; s.classList.add("cur"); } });
+    }
+    function svTick() { clearTimeout(svTimer); if (!svOn) return; svTimer = setTimeout(() => { showSv((svCur + 1) % 10, false); svTick(); }, SV_MS); }
+    function setSvOn(on) { if (on && !svOn) { svOn = true; showSv(0, true); svTick(); } else if (!on && svOn) { svOn = false; clearTimeout(svTimer); } }
+    function checkSv() { const r = svSec.getBoundingClientRect(), vh = window.innerHeight; setSvOn(r.top < vh * 0.5 && r.bottom > vh * 0.5); }
+    window.addEventListener("scroll", checkSv, { passive: true }); window.addEventListener("resize", checkSv); window.addEventListener("load", checkSv); checkSv();
+    segs.forEach((s, k) => s.addEventListener("click", () => { showSv(k, false); svTick(); }));
+    document.getElementById("yr").textContent = Math.max(2026, new Date().getFullYear());
+    const co = new IntersectionObserver((es) => es.forEach((x) => { if (!x.isIntersecting) return; co.unobserve(x.target); const el = x.target, n = +el.dataset.n, s = el.dataset.s, t0 = performance.now(); (function f(t) { const k = Math.min(1, (t - t0) / 1500); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))) + (k === 1 ? s : ""); if (k < 1) requestAnimationFrame(f); })(t0); }), { threshold: 0.6 });
+    document.querySelectorAll("[data-n]").forEach((el) => co.observe(el));
+    const TT = [["InspireZest truly understands the pulse of modern business. Their innovative AI integrations and seamless digital solutions have streamlined our workflow.", "David"], ["InspireZest exceeded all our expectations! Their team's dedication, creativity and technical prowess brought our vision to life.", "Ganesh"], ["InspireZest has been instrumental in propelling our business to new heights. Their digital solutions optimized our operations.", "Aswin"], ["Their innovative AI technologies and web development expertise catapulted our online presence, resulting in increased engagement and revenue.", "Anshad"], ["Unmatched professionalism throughout our project. Their ability to understand our unique needs made them an invaluable partner.", "Priya"]], qt = document.getElementById("qt"), qa = document.getElementById("qa"); let qi = 0;
+    function showQ(i) { qt.style.opacity = 0; setTimeout(() => { qt.textContent = "“" + TT[i][0] + "”"; qa.textContent = "— " + TT[i][1]; qt.style.opacity = 1; }, 300); }
+    showQ(0); setInterval(() => { qi = (qi + 1) % TT.length; showQ(qi); }, 6500);
+    window.addEventListener("scroll", pageState, { passive: true }); pageState();
+
+    // ================= CURSOR TRACKING + BLINK (EVE) =================
+    const raycaster = new THREE.Raycaster();
+    const pointerNDC = new THREE.Vector2(0, 0);
+    let pointerActive = false, heroScrollRatio = 0, isHoveringRobot = false;
+    let nextBlinkTime = 2.4, blinkProgress = -1, happySquint = 0, eyeX = 0, eyeY = 0;
+    function triggerBlink() { if (blinkProgress < 0) blinkProgress = 0; }
+    window.addEventListener("pointermove", (e) => { pointerNDC.x = (e.clientX / window.innerWidth) * 2 - 1; pointerNDC.y = -(e.clientY / window.innerHeight) * 2 + 1; pointerActive = true; }, { passive: true });
+    window.addEventListener("scroll", () => { heroScrollRatio = window.scrollY / Math.max(window.innerHeight, 1); }, { passive: true });
+    heroScrollRatio = window.scrollY / Math.max(window.innerHeight, 1);
+    window.addEventListener("resize", () => {
+      camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight);
+      fxCam.aspect = camera.aspect; fxCam.updateProjectionMatrix(); fxR.setSize(window.innerWidth, window.innerHeight);
+    });
+    const clock = new THREE.Clock();
+    let prevRobotX = 0, prevRobotY = 0.22;
+    function animate() {
+      requestAnimationFrame(animate);
+      const delta = Math.min(clock.getDelta(), 0.05), t = clock.elapsedTime, hr = heroScrollRatio, isMobile = window.innerWidth < 768;
+      const halfH = 6.8 * Math.tan((36 * Math.PI) / 360), halfW = halfH * camera.aspect;
+      // particles
+      sceneCur += (sceneTarget - sceneCur) * Math.min(1, delta * 3.0);
+      fxMat.uniforms.uTime.value = t; fxMat.uniforms.uScene.value = Math.min(5, Math.max(0, sceneCur));
+      fxMat.uniforms.uAlpha.value = Math.min(1, t / 1.5) * 0.95; fxMat.uniforms.uScale.value = isMobile ? 0.6 : 1.0;
+      if (pointerActive) fxMat.uniforms.uMouse.value.set(pointerNDC.x * halfW, pointerNDC.y * halfH); else fxMat.uniforms.uMouse.value.set(99, 99);
+      fxCam.position.x += ((pointerActive ? pointerNDC.x * 0.3 : 0) - fxCam.position.x) * 0.04; fxCam.position.y += ((pointerActive ? pointerNDC.y * 0.18 : 0) - fxCam.position.y) * 0.04; fxCam.lookAt(0, 0, 0);
+      fxR.render(fxScene, fxCam);
+      purpleRim.position.x = -5.0 + (pointerActive ? pointerNDC.x * 1.5 : 0);
+      blueRim.position.x = 5.0 + (pointerActive ? pointerNDC.x * 1.5 : 0);
+      // --- FULL-BODY EVE (Exact Same Home Settings + Scroll Cursor Companion Across Entire Page) ---
+      const followBlend = THREE.MathUtils.clamp((hr - 0.22) / 0.45, 0, 1);
+      canvas.style.zIndex = followBlend > 0.25 ? "35" : "2";
+      canvas.style.opacity = "1";
+
+      const homeScale = isMobile ? 0.68 : 0.98;
+      const homeX = 0;
+      const homeY = 0.22 + Math.sin(t * 1.6) * 0.055;
+
+      const companionScale = (isMobile ? 0.28 : 0.32) * (1 + 0.5 * ((window.__gal && window.__gal.w) || 0));
+      const defaultCompX = halfW * 0.72;
+      const defaultCompY = -halfH * 0.48;
+      const rawCompX = pointerActive ? pointerNDC.x * halfW + (isMobile ? 0 : 0.48) : defaultCompX;
+      const rawCompY = pointerActive ? pointerNDC.y * halfH - 0.04 : defaultCompY;
+      const G = window.__gal || { w: 0, p: 0 };
+      const compX0 = THREE.MathUtils.clamp(rawCompX, -halfW + 0.45, halfW - 0.45);
+      const compY0 = THREE.MathUtils.clamp(rawCompY, -halfH + 0.68, halfH - 0.35) + Math.sin(t * 2.4) * 0.035;
+      // gallery: EVE glides through the exhibition as you scroll (weaves left and right, bobbing like it is walking)
+      const galX = halfW * (isMobile ? 0.55 : 0.78) * Math.sin(G.p * Math.PI * 7.0);
+      const galY = -halfH * (isMobile ? 0.28 : 0.5) + Math.sin(G.p * Math.PI * 38.0) * 0.12 + Math.sin(t * 2.2) * 0.04;
+      const compX = THREE.MathUtils.lerp(compX0, galX, G.w);
+      const compY = THREE.MathUtils.lerp(compY0, galY, G.w);
+
+      const targetX = THREE.MathUtils.lerp(homeX, compX, followBlend);
+      const targetY = THREE.MathUtils.lerp(homeY, compY, followBlend);
+      const targetScale = THREE.MathUtils.lerp(homeScale, companionScale, followBlend);
+
+      const moveLerp = followBlend > 0.15 ? 4.8 : 2.8;
+      robotGroup.position.x = THREE.MathUtils.lerp(robotGroup.position.x, targetX, delta * moveLerp);
+      robotGroup.position.y = THREE.MathUtils.lerp(robotGroup.position.y, targetY, delta * moveLerp);
+      robotGroup.position.z = THREE.MathUtils.lerp(robotGroup.position.z, followBlend * 1.35, delta * 3.5);
+      robotGroup.scale.setScalar(THREE.MathUtils.lerp(robotGroup.scale.x, targetScale, delta * 3.5));
+
+      const hoverPulse = Math.sin(t * 1.6);
+      floorShadow.scale.setScalar(1.0 - hoverPulse * 0.06);
+      floorShadowMat.opacity = (0.9 - followBlend * 0.65) * (0.9 + hoverPulse * 0.1);
+
+      const velX = (robotGroup.position.x - prevRobotX) / Math.max(delta, 0.001);
+      const velY = (robotGroup.position.y - prevRobotY) / Math.max(delta, 0.001);
+      prevRobotX = robotGroup.position.x;
+      prevRobotY = robotGroup.position.y;
+      const flightRoll = THREE.MathUtils.clamp(-velX * 0.045 * followBlend, -0.28, 0.28);
+      const flightPitch = THREE.MathUtils.clamp(-velY * 0.035 * followBlend, -0.2, 0.2);
+
+      headGroup.position.y = 0.72 + Math.sin(t * 1.6 + 0.5) * 0.028;
+      leftArm.position.y = -0.32 + Math.sin(t * 1.6 - 0.4) * 0.035;
+      rightArm.position.y = -0.32 + Math.sin(t * 1.6 - 0.4) * 0.035;
+
+      if (pointerActive && followBlend < 0.3) {
+        raycaster.setFromCamera(pointerNDC, camera);
+        const hits = raycaster.intersectObjects([headMesh, torsoMesh, leftArm, rightArm], false);
+        const nowHovered = hits.length > 0;
+        if (nowHovered && !isHoveringRobot) triggerBlink();
+        isHoveringRobot = nowHovered;
+      } else {
+        isHoveringRobot = false;
+      }
+
+      const cursorWorldX = pointerActive ? pointerNDC.x * halfW : 0;
+      const cursorWorldY = pointerActive ? pointerNDC.y * halfH : 0;
+      const gazeDeltaX = pointerActive ? THREE.MathUtils.clamp((cursorWorldX - robotGroup.position.x) / 1.4, -1, 1) : 0;
+      const gazeDeltaY = pointerActive ? THREE.MathUtils.clamp((cursorWorldY - robotGroup.position.y) / 1.2, -1, 1) : 0;
+
+      const relX = THREE.MathUtils.lerp(pointerActive ? THREE.MathUtils.clamp(pointerNDC.x, -1, 1) : 0, gazeDeltaX, followBlend);
+      const relY = THREE.MathUtils.lerp(pointerActive ? THREE.MathUtils.clamp(pointerNDC.y - 0.05, -1, 1) : 0, gazeDeltaY, followBlend);
+
+      eyeX = THREE.MathUtils.lerp(eyeX, relX, delta * 9.0);
+      eyeY = THREE.MathUtils.lerp(eyeY, relY, delta * 9.0);
+
+      headGroup.rotation.y = THREE.MathUtils.lerp(headGroup.rotation.y, relX * 0.36, delta * 5.5);
+      headGroup.rotation.x = THREE.MathUtils.lerp(headGroup.rotation.x, -relY * 0.24 + flightPitch, delta * 5.5);
+      headGroup.rotation.z = THREE.MathUtils.lerp(headGroup.rotation.z, -relX * 0.07 + flightRoll * 0.5, delta * 4.5);
+      bodyGroup.rotation.y = THREE.MathUtils.lerp(bodyGroup.rotation.y, relX * 0.16, delta * 3.5);
+      bodyGroup.rotation.z = THREE.MathUtils.lerp(bodyGroup.rotation.z, flightRoll, delta * 4.5);
+
+      if (t >= nextBlinkTime && blinkProgress < 0) {
+        blinkProgress = 0;
+        nextBlinkTime = t + 2.5 + Math.random() * 2.8;
+      }
+
+      let blinkScale = 1.0;
+      if (blinkProgress >= 0) {
+        blinkProgress += delta * 5.6;
+        if (blinkProgress >= 1) {
+          blinkProgress = -1;
+        } else {
+          blinkScale = 1.0 - Math.sin(blinkProgress * Math.PI) * 0.94;
+        }
+      }
+
+      const targetSquint = isHoveringRobot ? 0.72 : 0.0;
+      happySquint = THREE.MathUtils.lerp(happySquint, targetSquint, delta * 6.0);
+
+      drawEyes(eyeX, eyeY, blinkScale, happySquint);
+
+      
+      renderer.render(scene, camera);
+    }
+    animate();
+</script>
+<script>
+window.PROJECTS = [
+ {
+  "n": "Atrium Design Studio",
+  "t": "Web Development",
+  "s": "/images/p01.jpg",
+  "a": 1.627
+ },
+ {
+  "n": "Global Compact Network UAE",
+  "t": "Web Development",
+  "s": "/images/p02.jpg",
+  "a": 1.737
+ },
+ {
+  "n": "Winskart",
+  "t": "E-Commerce",
+  "s": "/images/p03.jpg",
+  "a": 1.619
+ },
+ {
+  "n": "AMCOS",
+  "t": "Web Development",
+  "s": "/images/p04.jpg",
+  "a": 1.61
+ },
+ {
+  "n": "MASKN",
+  "t": "Web Development",
+  "s": "/images/p05.jpg",
+  "a": 1.627
+ },
+ {
+  "n": "Society of Chartered Physiotherapists of India",
+  "t": "Web Platform",
+  "s": "/images/p06.jpg",
+  "a": 1.649
+ },
+ {
+  "n": "Homely Spices",
+  "t": "E-Commerce",
+  "s": "/images/p07.jpg",
+  "a": 1.856
+ },
+ {
+  "n": "Bishop Jerome School",
+  "t": "Web Development",
+  "s": "/images/p08.jpg",
+  "a": 1.829
+ },
+ {
+  "n": "Vimala Hridaya Convent School",
+  "t": "Web Development",
+  "s": "/images/p09.jpg",
+  "a": 1.787
+ },
+ {
+  "n": "My Health Spirit",
+  "t": "E-Commerce",
+  "s": "/images/p10.jpg",
+  "a": 1.483
+ },
+ {
+  "n": "S S Samithi Abhayakendram",
+  "t": "Web Development",
+  "s": "/images/p11.jpg",
+  "a": 1.586
+ },
+ {
+  "n": "Dentouch",
+  "t": "Web Development",
+  "s": "/images/p12.jpg",
+  "a": 1.68
+ },
+ {
+  "n": "Vijaya Hospital",
+  "t": "Brochure Design",
+  "s": "/images/p13.jpg",
+  "a": 1.0
+ },
+ {
+  "n": "Vijaya Hospital",
+  "t": "Brochure Design",
+  "s": "/images/p14.jpg",
+  "a": 0.998
+ },
+ {
+  "n": "LEADZ Study Abroad",
+  "t": "Hoarding Design",
+  "s": "/images/p15.jpg",
+  "a": 0.994
+ },
+ {
+  "n": "LEADZ Study Abroad",
+  "t": "Outdoor Branding",
+  "s": "/images/p16.jpg",
+  "a": 1.0
+ },
+ {
+  "n": "Vimala Hridaya Convent School",
+  "t": "Outdoor Branding",
+  "s": "/images/p17.jpg",
+  "a": 1.091
+ },
+ {
+  "n": "Karunya Eye Hospital",
+  "t": "Hoarding Campaign",
+  "s": "/images/p18.jpg",
+  "a": 1.091
+ },
+ {
+  "n": "Fur Haven",
+  "t": "Signage & Branding",
+  "s": "/images/p19.jpg",
+  "a": 1.091
+ },
+ {
+  "n": "Restaurant Menu",
+  "t": "Menu & Print Design",
+  "s": "/images/p20.jpg",
+  "a": 0.998
+ },
+ {
+  "n": "Restaurant Menu",
+  "t": "Menu & Print Design",
+  "s": "/images/p21.jpg",
+  "a": 1.002
+ },
+ {
+  "n": "Restaurant Menu",
+  "t": "Menu & Print Design",
+  "s": "/images/p22.jpg",
+  "a": 1.0
+ },
+ {
+  "n": "Restaurant Menu",
+  "t": "Menu & Print Design",
+  "s": "/images/p23.jpg",
+  "a": 1.0
+ },
+ {
+  "n": "LEADZ Study Abroad",
+  "t": "Poster Design",
+  "s": "/images/p24.jpg",
+  "a": 1.002
+ },
+ {
+  "n": "Samudra",
+  "t": "Business Card Design",
+  "s": "/images/p25.jpg",
+  "a": 1.096
+ },
+ {
+  "n": "KALO",
+  "t": "Business Card Design",
+  "s": "/images/p26.jpg",
+  "a": 1.096
+ },
+ {
+  "n": "Orthopaedic Surgeons 24x7",
+  "t": "Healthcare Poster",
+  "s": "/images/p27.jpg",
+  "a": 1.0
+ }
+];
+
+/* Projects gallery: artworks sit in 3D depth; scrolling moves the camera forward through the exhibition */
+(function () {
+  var sec = document.getElementById("portfolio"), corr = document.getElementById("gcorr"), cap = document.getElementById("gcap"),
+      gk = document.getElementById("gk"), gt = document.getElementById("gt"), gcat = document.getElementById("gcat"), gd = document.getElementById("gd"),
+      idx = document.getElementById("gidx"), hint = document.getElementById("ghint"), data = window.PROJECTS, N = data.length, D = 560, frames = [], ticks = [];
+  var DESC = { "Web Development": "A responsive website designed and built by InspireZest.", "Web Platform": "A clean web platform built for an association and its members.",
+    "Brochure Design": "Print brochure design that carries the hospital's brand identity.", "Hoarding Design": "Large-format outdoor design made to be noticed from the street.",
+    "Outdoor Branding": "Outdoor branding that takes the identity out to the street.", "Menu & Print Design": "Menu and print layout designed for easy reading and appetite appeal.",
+    "Poster Design": "A bold, campaign-ready poster layout.", "Hoarding Campaign": "A high-visibility hoarding for a regional healthcare campaign.", "Signage & Branding": "Signage and storefront branding for a pet shop and grooming parlour.", "E-Commerce": "An online store built for easy browsing and ordering.", "Business Card Design": "Premium business card design with a refined brand finish.", "Healthcare Poster": "A bold healthcare campaign poster." };
+  data.forEach(function (d, i) {
+    var f = document.createElement("div"); f.className = "gf"; f.setAttribute("data-n", d.n); f.style.setProperty("--ar", d.a); f.style.setProperty("--w", d.a > 1.2 ? "min(640px,82vw)" : "min(430px,68vw)");
+    var im = document.createElement("img"); im.alt = d.n; im.src = d.s; im.draggable = false; im.onerror = function () { im.remove(); f.classList.add("noimg"); };
+    f.appendChild(im); corr.appendChild(f); frames.push(f);
+    var tk = document.createElement("i"); tk.onclick = function () { var r = sec.getBoundingClientRect(), top = r.top + scrollY; scrollTo({ top: top + (i / (N - 1)) * (r.height - innerHeight), behavior: "smooth" }); };
+    idx.appendChild(tk); ticks.push(tk);
+  });
+  var cl = function (v) { return Math.max(0, Math.min(1, v)); }, sm = function (a, b, x) { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); }, lerp = function (a, b, t) { return a + (b - a) * t; };
+  var cur = -1, ticking = false;
+  window.__gal = { w: 0, p: 0 }; sec.style.height = (100 + N * 30) + "vh";
+  function show(i) {
+    cur = i; gk.textContent = String(i + 1).padStart(2, "0") + " / " + String(N).padStart(2, "0"); gt.textContent = data[i].n; gcat.textContent = data[i].t; gd.textContent = DESC[data[i].t] || "Project by InspireZest Technologies.";
+    cap.classList.remove("sw"); void cap.offsetWidth; cap.classList.add("sw");
+    ticks.forEach(function (e, k) { e.classList.toggle("on", k === i); });
+  }
+  function render() {
+    ticking = false;
+    var r = sec.getBoundingClientRect(), vh = innerHeight, W = innerWidth, mob = W < 768, p = cl(-r.top / (r.height - vh)), f = p * (N - 1);
+    window.__gal.p = p; window.__gal.w = sm(0, 1, cl((vh * 0.65 - r.top) / (vh * 0.4))) * sm(0, 1, cl((r.bottom - vh * 0.35) / (vh * 0.4)));
+    frames.forEach(function (el, i) {
+      var dist = i - f, a = Math.abs(dist);
+      if (dist > 3.4 || dist < -1.1) { el.style.display = "none"; return; }
+      el.style.display = "block";
+      var act = 1 - sm(0, 1, a), side = i % 2 ? -1 : 1;
+      var bx = side * (0.14 + 0.07 * ((i * 7) % 3)) * W, by = (((i * 5) % 3) - 1) * 0.1 * vh;
+      var tx = mob ? 0 : W * 0.16, x = lerp(bx, tx, act) - (mob ? 0 : -W * 0.0) , y = lerp(by, mob ? -vh * 0.08 : 0, act);
+      var z = -dist * D, ry = side * -11 * (1 - act);
+      el.style.transform = "translate3d(" + (W * 0.5 + x).toFixed(1) + "px," + (vh * 0.5 + y).toFixed(1) + "px," + z.toFixed(1) + "px) rotateY(" + ry.toFixed(2) + "deg)";
+      el.style.opacity = (dist >= 0 ? cl(1 - dist * 0.4) : cl(1 + dist * 1.3)).toFixed(3);
+      el.style.filter = dist > 0.05 ? "blur(" + Math.min(5, dist * 1.6).toFixed(2) + "px) brightness(" + (1 - Math.min(0.55, dist * 0.2)).toFixed(2) + ")" : "none";
+      el.style.zIndex = String(100 - Math.round(a * 10));
+    });
+    var i = Math.max(0, Math.min(N - 1, Math.round(f))); if (i !== cur) show(i);
+    hint.style.opacity = p < 0.04 ? 1 : 0;
+  }
+  function req() { if (!ticking) { ticking = true; requestAnimationFrame(render); } }
+  addEventListener("scroll", req, { passive: true }); addEventListener("resize", req); show(0); render();
+})();
+</script>
+</body></html>

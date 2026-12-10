@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Top Mobile App Development Company | Kollam | Kerala | India | InspireZest IT Solutions</title>
+<meta name="description" content="At InspireZest, we believe technology is the cornerstone of a thriving future. Top mobile app development, web development, AI integrations, e-commerce, ERP & digital marketing company in Kollam, Kerala, India and Abu Dhabi, UAE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--p:#a13fe8;--b:#009dff;--pk:#ff4d8d;--ink:#fff;--mut:#b4bccb}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:#030208}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:#030208;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.num,.logo,nav a,.tab-btn{font-family:Montserrat,sans-serif}
+::selection{background:rgba(161,63,232,.55)}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:#06040d}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--p),var(--b));border-radius:9px}
+
+#fx-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#webgl-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:35;pointer-events:none}
+#sp{position:fixed;top:0;left:0;height:2px;width:0;z-index:60;background:linear-gradient(90deg,var(--pk),var(--p),var(--b))}
+
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,56px);height:68px;transition:.3s}
+header.s{background:rgba(3,2,8,.68);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+.logo{font-weight:800;font-size:18px;letter-spacing:.02em;text-decoration:none;color:#fff}
+.logo span{background:linear-gradient(90deg,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+nav{position:fixed;top:16px;right:clamp(12px,3vw,40px);z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:1px;animation:mnu .7s .2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes mnu{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+nav a{display:inline-flex;align-items:center;gap:6px;font:500 14px "Plus Jakarta Sans";text-transform:lowercase;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.65);text-decoration:none;padding:4px 0;transition:.2s}
+nav a::after{content:"↗";font-size:12px;transition:.25s}
+nav a:hover,nav a.act{color:#d8b4fe}
+nav a:hover::after{transform:translate(2px,-2px)}
+
+main{position:relative;z-index:10}
+.wrap{max-width:1100px;margin:auto;padding:0 24px}
+.eb{font:800 11px Montserrat;letter-spacing:.26em;text-transform:uppercase;background:linear-gradient(90deg,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.pill{display:inline-block;padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);backdrop-filter:blur(10px);font:700 10px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:#d6dbe6}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:99px;font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;text-decoration:none;background:linear-gradient(90deg,var(--p),var(--b));box-shadow:0 10px 34px rgba(161,63,232,.38);transition:.3s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,157,255,.5)}
+.btn.g{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.24);backdrop-filter:blur(10px)}
+.btn.g:hover{background:rgba(255,255,255,.14)}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+
+/* Section 1: About Hero */
+.hero-about{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:130px 24px 70px}
+.hero-about h1{font-size:clamp(28px,4.5vw,56px);font-weight:700;line-height:1.12;letter-spacing:-.03em;max-width:940px;margin:18px auto 22px}
+.hero-about h1 em{font-style:normal;background:linear-gradient(90deg,#ff7aa8,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy{max-width:780px;margin:0 auto;display:grid;gap:16px}
+.hero-copy p{color:var(--mut);font-size:clamp(14.5px,1.45vw,17px);line-height:1.8}
+
+.stats{display:flex;justify-content:center;gap:clamp(24px,6vw,72px);margin-top:42px;flex-wrap:wrap}
+.stats b{display:block;font:800 clamp(32px,4.6vw,52px) Montserrat;background:linear-gradient(90deg,#ff7aa8,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{font:600 11px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+
+/* Section Jump Pills */
+.view-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:34px}
+.view-nav a{padding:8px 14px;border-radius:99px;font:700 10px Montserrat;letter-spacing:.16em;text-transform:uppercase;color:#cfd6e6;text-decoration:none;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);transition:.25s}
+.view-nav a:hover{border-color:rgba(192,132,252,.6);color:#fff;background:rgba(161,63,232,.18)}
+
+/* Sections */
+.sec{padding:92px 0}
+.sec-h{text-align:center;margin-bottom:46px}
+.sec-h h2{font-size:clamp(28px,4.2vw,48px);font-weight:700;letter-spacing:-.03em;margin-top:12px}
+.sec-h p{color:var(--mut);font-size:15px;max-width:640px;margin:12px auto 0;line-height:1.7}
+
+/* Section 2: Mission & Vision */
+.mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.mv-card{position:relative;padding:36px 32px;border-radius:26px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(16px);transition:.35s;overflow:hidden}
+.mv-card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at top right,rgba(161,63,232,.16),transparent 60%);pointer-events:none}
+.mv-card.vis::before{background:radial-gradient(circle at top right,rgba(0,157,255,.16),transparent 60%)}
+.mv-card:hover{transform:translateY(-6px);border-color:rgba(192,132,252,.55)}
+.mv-tag{font:800 11px Montserrat;letter-spacing:.26em;text-transform:uppercase;color:#ff7aa8;margin-bottom:14px;display:block}
+.mv-card.vis .mv-tag{color:#38bdf8}
+.mv-card h3{font-size:clamp(22px,2.4vw,28px);font-weight:700;margin-bottom:14px;letter-spacing:-.02em}
+.mv-card p{color:var(--mut);font-size:15px;line-height:1.82}
+
+/* Section 3: Interactive Capability Views */
+.cap-shell{display:grid;grid-template-columns:320px 1fr;gap:22px;align-items:stretch}
+.cap-tabs{display:flex;flex-direction:column;gap:8px}
+.tab-btn{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;padding:13px 16px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);color:#cdd5e3;font-size:12.5px;font-weight:700;letter-spacing:.04em;cursor:pointer;transition:.25s;backdrop-filter:blur(10px)}
+.tab-btn span.ix{font-size:10px;letter-spacing:.18em;color:#8b95a8;margin-right:10px}
+.tab-btn:hover{border-color:rgba(192,132,252,.5);color:#fff;transform:translateX(4px)}
+.tab-btn.on{background:linear-gradient(90deg,rgba(161,63,232,.32),rgba(0,157,255,.26));border-color:rgba(192,132,252,.75);color:#fff;box-shadow:0 10px 30px rgba(161,63,232,.22)}
+.tab-btn.on span.ix{color:#38bdf8}
+
+.cap-view{position:relative;padding:38px 34px;border-radius:26px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(16px);display:flex;flex-direction:column;justify-content:space-between}
+.cap-view.anim>*{animation:fadeSlide .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cap-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.cap-num{font:800 11px Montserrat;letter-spacing:.26em;color:#c084fc}
+.cap-badge{font:700 10px Montserrat;letter-spacing:.18em;text-transform:uppercase;padding:6px 12px;border-radius:99px;background:rgba(0,157,255,.12);border:1px solid rgba(0,157,255,.3);color:#38bdf8}
+.cap-view h3{font-size:clamp(26px,3.2vw,38px);font-weight:700;letter-spacing:-.02em;margin-bottom:16px}
+.cap-body p{color:var(--mut);font-size:15px;line-height:1.82}
+.cap-body p+p{margin-top:14px}
+.cap-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1)}
+.cap-url{font:600 11px Montserrat;letter-spacing:.08em;color:#8b95a8}
+
+/* Section 4: Recognitions ("Meet us at") */
+.rec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rec-card{padding:28px 24px;border-radius:22px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(12px);text-align:center;transition:.3s}
+.rec-card:hover{transform:translateY(-5px);border-color:rgba(0,157,255,.55);background:rgba(255,255,255,.08)}
+.rec-card b{display:block;font:800 15px Montserrat;letter-spacing:.06em;margin-bottom:8px;background:linear-gradient(90deg,#ff7aa8,#c084fc,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rec-card span{color:var(--mut);font-size:13.5px;line-height:1.6}
+
+/* Section 5: Offices & Footer Directory */
+.dir-grid{display:grid;grid-template-columns:1.1fr 1.1fr .9fr;gap:20px}
+.dir-card{padding:30px;border-radius:24px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px)}
+.dir-card .loc{font:800 10px Montserrat;letter-spacing:.24em;text-transform:uppercase;color:#38bdf8;margin-bottom:10px;display:block}
+.dir-card h3{font-size:20px;margin-bottom:12px}
+.dir-card p,.dir-card a{color:var(--mut);font-size:14px;line-height:1.78;text-decoration:none}
+.dir-card a:hover{color:#fff}
+.srv-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.srv-links a{font:600 11.5px Montserrat;padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:#d7deec;transition:.2s}
+.srv-links a:hover{border-color:rgba(192,132,252,.65);color:#fff;background:rgba(161,63,232,.2)}
+
+/* Floating WhatsApp Button */
+.wa-fab{position:fixed;left:clamp(16px,2.5vw,28px);bottom:24px;z-index:55;display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:99px;background:linear-gradient(90deg,#10b981,#059669);color:#fff;font:700 11px Montserrat;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;box-shadow:0 10px 30px rgba(16,185,129,.35);transition:.3s}
+.wa-fab:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(16,185,129,.55)}
+
+footer{position:relative;z-index:10;padding:26px;text-align:center;font-size:12px;color:#8b95a8;border-top:1px solid rgba(255,255,255,.07);background:rgba(3,2,8,.7)}
+footer a{color:inherit}
+
+@media(max-width:960px){.mv-grid,.cap-shell,.dir-grid{grid-template-columns:1fr}.cap-tabs{display:grid;grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.rec-grid,.cap-tabs{grid-template-columns:1fr}.wa-fab span{display:none}.wa-fab{padding:12px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="fx-canvas" aria-hidden="true"></canvas>
+<canvas id="webgl-canvas" aria-hidden="true"></canvas>
+<div id="sp"></div>
+
+<header id="hdr">
+  <a class="logo" href="index.html">#INSPIRE<span>ZEST</span></a>
+  <nav id="nav">
+    <a href="index.html">home</a>
+    <a href="top-mobile-app-development-company-kollam-kerala.html" class="act">about</a>
+    <a href="best-logo-design-company-kollam-kerala.html">portfolio</a>
+    <a href="best-digital-marketing-company-kollam-kerala.html">services</a>
+    <a href="contact.html">contact us</a>
+  </nav>
+</header>
+
+<main>
+  <!-- VIEW 1: HERO & ABOUT STORY -->
+  <section id="hero-about" class="hero-about">
+    <div class="wrap">
+      <span class="pill">InspireZest IT Solutions · Kollam · Kerala · India</span>
+      <h1>Top Mobile App Development Company in <em>Kollam, Kerala</em></h1>
+      <div class="hero-copy">
+        <p>At InspireZest, we believe technology is the cornerstone of a thriving future. As the top mobile app development company in Kollam, Kerala, India, we're dedicated to empowering businesses with cutting-edge solutions that drive results.</p>
+        <p>At the heart of our success lies a team of highly skilled professionals who share a deep passion for technology. Our diverse skill set encompasses all aspects of digital marketing, ensuring we stay ahead of the curve and deliver innovative solutions tailored to your evolving needs.</p>
+      </div>
+
+      <div class="stats">
+        <div><b data-n="150" data-s="+">0</b><span>Active clients</span></div>
+        <div><b data-n="75" data-s="+">0</b><span>Projects done</span></div>
+        <div><b data-n="10" data-s="">0</b><span>Core services</span></div>
+        <div><b data-n="2" data-s="">0</b><span>Global offices</span></div>
+      </div>
+
+      <div class="view-nav" aria-label="About page sections">
+        <a href="#mission-vision">Mission &amp; Vision</a>
+        <a href="#capabilities">AI &amp; Capabilities</a>
+        <a href="#recognitions">Meet Us At</a>
+        <a href="#offices">Offices &amp; Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: MISSION & VISION -->
+  <section id="mission-vision" class="sec">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="eb">Purpose &amp; Direction</span>
+        <h2>Driven by innovation. Focused on your growth.</h2>
+      </div>
+      <div class="mv-grid">
+        <article class="mv-card">
+          <span class="mv-tag">01 / MISSION</span>
+          <h3>Catalyst for your business success</h3>
+          <p>At Inspirezest Technologies, our mission is to be the catalyst for your business success. We strive to provide the best-in-class software solutions that not only meet but exceed your expectations. Our dedicated team of experts is committed to delivering cutting-edge technologies, fostering growth, and ensuring your digital presence stands out in the competitive landscape.</p>
+        </article>
+        <article class="mv-card vis">
+          <span class="mv-tag">02 / VISION</span>
+          <h3>Trusted global partner in transformation</h3>
+          <p>Our vision at InspireZest is to be the catalyst for positive change in the business landscape, driving innovation, and transformation through our cutting-edge solutions and unwavering commitment to client satisfaction. We aspire to be recognized globally as a trusted partner, renowned for our creativity, expertise, and dedication to pushing the boundaries of possibility.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: INTERACTIVE CAPABILITY VIEWS (10 TABS) -->
+  <section id="capabilities" class="sec">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="eb">What We Build</span>
+        <h2>AI Integrations &amp; Full-Stack Capabilities</h2>
+        <p>Select any capability below to switch views and inspect how InspireZest delivers measurable outcomes.</p>
+      </div>
+
+      <div class="cap-shell">
+        <div class="cap-tabs" id="cap-tabs" role="tablist" aria-label="InspireZest Capabilities"></div>
+
+        <div class="cap-view" id="cap-view" role="tabpanel">
+          <div>
+            <div class="cap-meta">
+              <span class="cap-num" id="cap-num">01 / 10</span>
+              <span class="cap-badge" id="cap-badge">Core Capability</span>
+            </div>
+            <h3 id="cap-title">AI Integrations</h3>
+            <div class="cap-body" id="cap-body"></div>
+          </div>
+          <div class="cap-foot">
+            <span class="cap-url" id="cap-url">View URL: #cap-ai</span>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn" id="cap-link" href="service-software-development.html">Explore service ↗</a>
+              <a class="btn g" href="contact.html">Discuss project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: RECOGNITIONS / MEET US AT -->
+  <section id="recognitions" class="sec">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="eb">Meet Us At</span>
+        <h2>Recognised Startup &amp; Technology Ecosystem</h2>
+      </div>
+      <div class="rec-grid">
+        <div class="rec-card">
+          <b>DPIIT Recognised</b>
+          <span>Department for Promotion of Industry and Internal Trade, Government of India recognised startup.</span>
+        </div>
+        <div class="rec-card">
+          <b>Startup India</b>
+          <span>Registered innovator building scalable software, mobile apps, and AI-assisted business systems.</span>
+        </div>
+        <div class="rec-card">
+          <b>Kerala Startup Mission</b>
+          <span>Part of KSUM's technology ecosystem driving digital transformation from Kollam, Kerala.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 5: OFFICES, SERVICES & CONTACT -->
+  <section id="offices" class="sec">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="eb">Get In Touch</span>
+        <h2>India &amp; UAE Hubs</h2>
+      </div>
+      <div class="dir-grid">
+        <div class="dir-card">
+          <span class="loc">India Headquarters</span>
+          <h3>Kollam, Kerala</h3>
+          <p>2nd Floor, Velayudha Mansion,<br>SN College Junction, Kollam,<br>Kerala, India - 691001</p>
+          <p style="margin-top:14px">
+            <a href="tel:+919037374266">+91 9037374266</a><br>
+            <a href="mailto:info@inspirezesttechnologies.com">info@inspirezesttechnologies.com</a>
+          </p>
+        </div>
+
+        <div class="dir-card">
+          <span class="loc">UAE Office</span>
+          <h3>Abu Dhabi, UAE</h3>
+          <p>M26, Mussafah,<br>Abu Dhabi,<br>United Arab Emirates (UAE)</p>
+          <div class="row" style="justify-content:flex-start;margin-top:18px">
+            <a class="btn" href="contact.html">Start a project ↗</a>
+          </div>
+        </div>
+
+        <div class="dir-card">
+          <span class="loc">Services Directory</span>
+          <h3>Explore Services</h3>
+          <div class="srv-links">
+            <a href="service-web-development.html">Web Development</a>
+            <a href="service-digital-marketing.html">Digital Marketing</a>
+            <a href="service-mobile-apps.html">Mobile App Development</a>
+            <a href="service-e-commerce.html">E-commerce Development</a>
+            <a href="service-erp-systems.html">ERP Development</a>
+            <a href="service-branding.html">Branding</a>
+            <a href="service-seo.html">SEO</a>
+            <a href="service-google-ads.html">Google Ads</a>
+            <a href="service-logo-design.html">Logo Design</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<a class="wa-fab" href="https://wa.me/919037374266" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span>WhatsApp Us ↗</span>
+</a>
+
+<footer>Copyright © <span id="yr">2026</span> All rights reserved | InspireZest Technologies Pvt Ltd</footer>
+
+<script>
+// Interactive Capability Views (matching exact About page tabs + URLs)
+const CAPS = [
+  {
+    id: "cap-ai",
+    name: "AI Integrations",
+    badge: "Featured Innovation",
+    href: "service-software-development.html",
+    paragraphs: [
+      "AI integrations can revolutionize the way businesses operate and interact with their customers. At InspireZest, we understand the transformative power of artificial intelligence (AI) and its potential to drive innovation across various industries. By incorporating AI integrations into our services, we aim to help businesses harness the full potential of this cutting-edge technology to streamline processes, enhance customer experiences, and achieve their strategic objectives.",
+      "At InspireZest, we are committed to staying at the forefront of AI innovation and leveraging emerging technologies to empower businesses to thrive in the digital age. Our team of AI experts possesses the expertise and experience to design and implement bespoke AI solutions that address the unique needs and challenges of our clients, driving tangible business outcomes and fostering sustainable growth."
+    ]
+  },
+  {
+    id: "cap-web",
+    name: "Web Development",
+    badge: "Engineering",
+    href: "service-web-development.html",
+    paragraphs: [
+      "We build fast, responsive, and SEO-ready websites and web applications using HTML, CSS, JavaScript, React, Python, and Flask. Every build is engineered for crisp visual polish and smooth performance across mobile and desktop devices.",
+      "Whether you need an institutional portal, high-converting corporate site, or custom web platform, our team handles architecture, UI/UX, deployment, and ongoing maintenance."
+    ]
+  },
+  {
+    id: "cap-mobile",
+    name: "Mobile App Development",
+    badge: "iOS & Android",
+    href: "service-mobile-apps.html",
+    paragraphs: [
+      "As the top mobile app development company in Kollam, Kerala, we craft intuitive Android and iOS applications designed around real user behaviour. From consumer apps to enterprise field-force tools, performance and security come first.",
+      "We guide you from wireframing and API architecture right through Play Store and App Store publishing and post-launch updates."
+    ]
+  },
+  {
+    id: "cap-marketing",
+    name: "Digital Marketing",
+    badge: "Growth",
+    href: "service-digital-marketing.html",
+    paragraphs: [
+      "Our diverse digital marketing team combines creative storytelling with performance analytics to reach your ideal audience across social media, search, and email.",
+      "Every campaign is structured around measurable KPIs—qualified enquiries, brand recall, and sustained customer acquisition."
+    ]
+  },
+  {
+    id: "cap-ecommerce",
+    name: "E-commerce Development",
+    badge: "Retail & D2C",
+    href: "service-e-commerce.html",
+    paragraphs: [
+      "We engineer high-converting online stores with fast product discovery, mobile-first checkout, secure payment gateway integration, and automated order notifications.",
+      "With real-time inventory syncing and clean admin dashboards, managing products, discounts, and deliveries becomes effortless."
+    ]
+  },
+  {
+    id: "cap-branding",
+    name: "Branding",
+    badge: "Identity",
+    href: "service-branding.html",
+    paragraphs: [
+      "A strong brand speaks before you say a word. We craft cohesive brand guidelines, print brochures, hoardings, packaging, and digital collateral that make your business unmistakable.",
+      "From healthcare institutions and schools to retail and hospitality brands across India and the UAE, we unify every touchpoint."
+    ]
+  },
+  {
+    id: "cap-seo",
+    name: "SEO",
+    badge: "Organic Search",
+    href: "service-seo.html",
+    paragraphs: [
+      "Be discovered at the exact moment customers search for your products or services. We execute technical SEO audits, speed optimisation, structured schema, and local search enhancements.",
+      "Our ethical, long-term SEO strategies build durable rankings across Kollam, Kerala, India, and international markets."
+    ]
+  },
+  {
+    id: "cap-logo",
+    name: "Logo Design",
+    badge: "Visual Mark",
+    href: "service-logo-design.html",
+    paragraphs: [
+      "We design timeless, memorable logos engineered to look sharp on everything from a mobile app favicon to a roadside hoarding.",
+      "Every final mark is delivered with full vector source files, colour variations, and usage guidelines."
+    ]
+  },
+  {
+    id: "cap-erp",
+    name: "ERP Development",
+    badge: "Enterprise",
+    href: "service-erp-systems.html",
+    paragraphs: [
+      "Replace disconnected spreadsheets with one unified ERP system covering inventory, invoicing, accounts, HR, and sales pipelines.",
+      "Custom role-based dashboards give decision-makers live visibility into operations across branches in real time."
+    ]
+  },
+  {
+    id: "cap-ads",
+    name: "Google Ads",
+    badge: "Paid Search",
+    href: "service-google-ads.html",
+    paragraphs: [
+      "Capture high-intent buyers immediately with precision-targeted Google Search, Display, and Shopping campaigns.",
+      "We pair laser-focused keyword bidding with conversion-optimised landing pages so every rupee of ad spend delivers trackable ROI."
+    ]
+  }
+];
+
+const tabsEl = document.getElementById("cap-tabs");
+const viewEl = document.getElementById("cap-view");
+const numEl = document.getElementById("cap-num");
+const badgeEl = document.getElementById("cap-badge");
+const titleEl = document.getElementById("cap-title");
+const bodyEl = document.getElementById("cap-body");
+const urlEl = document.getElementById("cap-url");
+const linkEl = document.getElementById("cap-link");
+
+CAPS.forEach((c, idx) => {
+  const b = document.createElement("button");
+  b.className = "tab-btn";
+  b.type = "button";
+  b.setAttribute("role", "tab");
+  b.dataset.id = c.id;
+  b.innerHTML = `<span><span class="ix">${String(idx + 1).padStart(2, "0")}</span>${c.name}</span><span>↗</span>`;
+  b.addEventListener("click", () => selectCap(idx, true));
+  tabsEl.appendChild(b);
+});
+
+function selectCap(i, updateHash) {
+  const c = CAPS[i];
+  [...tabsEl.children].forEach((btn, k) => btn.classList.toggle("on", k === i));
+  numEl.textContent = `${String(i + 1).padStart(2, "0")} / ${String(CAPS.length).padStart(2, "0")}`;
+  badgeEl.textContent = c.badge;
+  titleEl.textContent = c.name;
+  bodyEl.innerHTML = c.paragraphs.map((p) => `<p>${p}</p>`).join("");
+  urlEl.textContent = `View URL: #${c.id}  |  Service Page: ${c.href}`;
+  linkEl.href = c.href;
+  viewEl.classList.remove("anim"); void viewEl.offsetWidth; viewEl.classList.add("anim");
+  if (updateHash) history.replaceState(null, "", `#${c.id}`);
+}
+
+const initHash = location.hash.replace("#", "");
+const foundIdx = CAPS.findIndex((c) => c.id === initHash);
+selectCap(foundIdx >= 0 ? foundIdx : 0, false);
+
+// Animated counters
+const co = new IntersectionObserver((es) => es.forEach((x) => {
+  if (!x.isIntersecting) return;
+  co.unobserve(x.target);
+  const el = x.target, n = +el.dataset.n, s = el.dataset.s, t0 = performance.now();
+  (function f(t) {
+    const k = Math.min(1, (t - t0) / 1400);
+    el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))) + (k === 1 ? s : "");
+    if (k < 1) requestAnimationFrame(f);
+  })(t0);
+}), { threshold: 0.5 });
+document.querySelectorAll("[data-n]").forEach((el) => co.observe(el));
+document.getElementById("yr").textContent = Math.max(2026, new Date().getFullYear());
+</script>
+
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+// --- 1. 3D RENDERER & STUDIO LIGHTING (Matching index.html) ---
+const canvas = document.getElementById("webgl-canvas");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "high-performance" });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.15;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 100);
+camera.position.set(0, 0, 6.8);
+
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.035).texture;
+pmrem.dispose();
+
+scene.add(new THREE.AmbientLight(0xffffff, 0.88));
+const keyLight = new THREE.DirectionalLight(0xffffff, 2.25); keyLight.position.set(3.5, 5.5, 5.0); scene.add(keyLight);
+const purpleRim = new THREE.DirectionalLight(0xa13fe8, 2.1); purpleRim.position.set(-5.0, 2.0, 1.5); scene.add(purpleRim);
+const blueRim = new THREE.DirectionalLight(0x009dff, 2.2); blueRim.position.set(5.0, -0.5, 2.0); scene.add(blueRim);
+
+// --- 2. FULL-BODY EVE ROBOT COMPANION ---
+const robotGroup = new THREE.Group(); scene.add(robotGroup);
+const headGroup = new THREE.Group(); headGroup.position.set(0, 0.72, 0); robotGroup.add(headGroup);
+const bodyGroup = new THREE.Group(); robotGroup.add(bodyGroup);
+const whiteGlossMat = new THREE.MeshPhysicalMaterial({ color: 0xf8fafc, roughness: 0.12, metalness: 0.05, clearcoat: 1.0, clearcoatRoughness: 0.04, envMapIntensity: 1.38 });
+
+function deformHeadPoint(x, y, z) { x *= 1.05; if (y > 0) y *= 0.88; else { y *= 0.72; x *= 1 + Math.abs(y) * 0.06; } z *= 0.88; return { x, y, z }; }
+const headMat = whiteGlossMat.clone();
+headMat.onBeforeCompile = (shader) => {
+  shader.vertexShader = shader.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vHeadLocal;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvHeadLocal = transformed;");
+  shader.fragmentShader = shader.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vHeadLocal;").replace("#include <color_fragment>", `#include <color_fragment>
+    if (vHeadLocal.z > 0.08) { float vx = vHeadLocal.x / 0.72, arch = 0.45 - 0.07 * (vHeadLocal.x * vHeadLocal.x), vy = (vHeadLocal.y + 0.04) / arch, oval = vx * vx + vy * vy;
+    float visorMask = 1.0 - smoothstep(0.95, 1.0, oval), rimShadow = smoothstep(0.82, 0.99, oval) * visorMask;
+    diffuseColor.rgb = mix(diffuseColor.rgb, mix(vec3(0.012, 0.018, 0.032), vec3(0.0), rimShadow), visorMask); }`)
+    .replace("#include <roughnessmap_fragment>", `#include <roughnessmap_fragment>
+    if (vHeadLocal.z > 0.08) { float vxR = vHeadLocal.x / 0.72, archR = 0.45 - 0.07 * (vHeadLocal.x * vHeadLocal.x), vyR = (vHeadLocal.y + 0.04) / archR;
+    roughnessFactor = mix(roughnessFactor, 0.04, 1.0 - smoothstep(0.95, 1.0, vxR * vxR + vyR * vyR)); }`);
+};
+const headGeo = new THREE.SphereGeometry(0.84, 64, 64), hPos = headGeo.attributes.position;
+for (let i = 0; i < hPos.count; i++) { const p = deformHeadPoint(hPos.getX(i), hPos.getY(i), hPos.getZ(i)); hPos.setXYZ(i, p.x, p.y, p.z); }
+headGeo.computeVertexNormals(); headGroup.add(new THREE.Mesh(headGeo, headMat));
+
+const eyeCanvas = document.createElement("canvas"); eyeCanvas.width = 512; eyeCanvas.height = 256;
+const eyeCtx = eyeCanvas.getContext("2d"), eyeTex = new THREE.CanvasTexture(eyeCanvas); eyeTex.colorSpace = THREE.SRGBColorSpace;
+const eyePatchGeo = new THREE.SphereGeometry(0.846, 48, 32, Math.PI * 0.27, Math.PI * 0.46, Math.PI * 0.36, Math.PI * 0.34), epPos = eyePatchGeo.attributes.position;
+for (let i = 0; i < epPos.count; i++) { const p = deformHeadPoint(epPos.getX(i), epPos.getY(i), epPos.getZ(i)); epPos.setXYZ(i, p.x, p.y, p.z + 0.008); }
+eyePatchGeo.computeVertexNormals();
+headGroup.add(new THREE.Mesh(eyePatchGeo, new THREE.MeshBasicMaterial({ map: eyeTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })));
+
+function drawEyes(lookX, lookY, blinkScale) {
+  const w = eyeCanvas.width, h = eyeCanvas.height; eyeCtx.clearRect(0, 0, w, h);
+  const cx = w * 0.5 + lookX * 52, cy = h * 0.52 - lookY * 32;
+  eyeCtx.save();
+  [-1, 1].forEach((side) => {
+    eyeCtx.save(); eyeCtx.translate(cx + side * 82, cy); eyeCtx.rotate(side * -0.15); eyeCtx.scale(1, Math.max(0.06, blinkScale));
+    const g = eyeCtx.createRadialGradient(0, 0, 10, 0, 0, 74); g.addColorStop(0, "rgba(34,211,238,.96)"); g.addColorStop(0.45, "rgba(0,157,255,.72)"); g.addColorStop(1, "rgba(0,157,255,0)");
+    eyeCtx.fillStyle = g; eyeCtx.beginPath(); eyeCtx.ellipse(0, 0, 68, 50, 0, 0, Math.PI * 2); eyeCtx.fill();
+    const c = eyeCtx.createRadialGradient(0, -3, 4, 0, 0, 48); c.addColorStop(0, "#ecfeff"); c.addColorStop(0.5, "#22d3ee"); c.addColorStop(1, "#0284c7");
+    eyeCtx.fillStyle = c; eyeCtx.beginPath(); eyeCtx.ellipse(0, 0, 46, 29, 0, 0, Math.PI * 2); eyeCtx.fill(); eyeCtx.restore();
+  });
+  eyeCtx.globalCompositeOperation = "destination-out"; eyeCtx.fillStyle = "rgba(0,0,0,.26)";
+  for (let y = 0; y < h; y += 6) eyeCtx.fillRect(0, y, w, 1.8);
+  eyeCtx.restore(); eyeTex.needsUpdate = true;
+}
+
+const torsoGeo = new THREE.LatheGeometry([new THREE.Vector2(0,-.26),new THREE.Vector2(.42,-.24),new THREE.Vector2(.68,-.17),new THREE.Vector2(.79,-.13),new THREE.Vector2(.84,-.18),new THREE.Vector2(.82,-.45),new THREE.Vector2(.72,-.92),new THREE.Vector2(.55,-1.36),new THREE.Vector2(.32,-1.68),new THREE.Vector2(.14,-1.81),new THREE.Vector2(0,-1.85)], 56);
+const torsoMesh = new THREE.Mesh(torsoGeo, whiteGlossMat); torsoMesh.scale.set(1.06, 1, 0.86); bodyGroup.add(torsoMesh);
+const armGeo = new THREE.LatheGeometry([new THREE.Vector2(0,0),new THREE.Vector2(.032,.03),new THREE.Vector2(.058,.28),new THREE.Vector2(.105,.72),new THREE.Vector2(.142,1.12),new THREE.Vector2(.125,1.32),new THREE.Vector2(.065,1.42),new THREE.Vector2(0,1.45)], 32);
+armGeo.translate(0, -1.45, 0);
+const leftArm = new THREE.Mesh(armGeo, whiteGlossMat); leftArm.scale.set(0.82, 1, 1.08); leftArm.position.set(-0.95, -0.32, 0.06); leftArm.rotation.z = 0.08; bodyGroup.add(leftArm);
+const rightArm = new THREE.Mesh(armGeo, whiteGlossMat); rightArm.scale.set(0.82, 1, 1.08); rightArm.position.set(0.95, -0.32, 0.06); rightArm.rotation.z = -0.08; bodyGroup.add(rightArm);
+
+// --- 3. PARTICLE BACKDROP ---
+const fxCanvas = document.getElementById("fx-canvas");
+const fxR = new THREE.WebGLRenderer({ canvas: fxCanvas, antialias: false, alpha: true });
+fxR.setPixelRatio(Math.min(window.devicePixelRatio, 1.6)); fxR.setSize(window.innerWidth, window.innerHeight);
+const fxScene = new THREE.Scene(), fxCam = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 100);
+fxCam.position.set(0, 0, 6.8);
+
+const NP = window.innerWidth < 768 ? 10000 : 24000, TAU = Math.PI * 2, fxGeo = new THREE.BufferGeometry();
+{
+  const T0 = new Float32Array(NP * 3), T1 = new Float32Array(NP * 3), Rn = new Float32Array(NP);
+  const rnd = Math.random, gs = () => (rnd() + rnd() + rnd() - 1.5) / 1.5;
+  for (let i = 0; i < NP; i++) {
+    const k = i * 3; Rn[i] = rnd();
+    const u = rnd() * 2 - 1, w = (rnd() - 0.5) * 1.6, tw = u * 5.5, h = u * 3.2;
+    T0[k] = Math.sin(h * 1.1) * 0.55 + w * Math.cos(tw); T0[k + 1] = h; T0[k + 2] = w * Math.sin(tw);
+    const r = Math.pow(rnd(), 0.72) * 5.0, a = (i % 3) * TAU / 3 + r * 0.95 + gs() * 0.4 / (0.5 + r * 0.35);
+    const gy = gs() * 0.12 * (1.2 - r / 6), gx = Math.cos(a) * r, gz = Math.sin(a) * r, tl = -1.0;
+    T1[k] = gx; T1[k + 1] = gy * Math.cos(tl) - gz * Math.sin(tl); T1[k + 2] = gy * Math.sin(tl) + gz * Math.cos(tl);
+  }
+  fxGeo.setAttribute("position", new THREE.BufferAttribute(T0, 3));
+  fxGeo.setAttribute("aT0", new THREE.BufferAttribute(T0, 3));
+  fxGeo.setAttribute("aT1", new THREE.BufferAttribute(T1, 3));
+  fxGeo.setAttribute("aRand", new THREE.BufferAttribute(Rn, 1));
+}
+const fxMat = new THREE.ShaderMaterial({
+  transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+  uniforms: { uTime: { value: 0 }, uMix: { value: 0 }, uAlpha: { value: 0 }, uSize: { value: 2.0 }, uPR: { value: Math.min(window.devicePixelRatio, 1.6) }, uMouse: { value: new THREE.Vector2(99, 99) } },
+  vertexShader: `attribute vec3 aT0, aT1; attribute float aRand; uniform float uTime, uMix, uSize, uPR, uAlpha; uniform vec2 uMouse; varying vec3 vCol; varying float vA;
+    vec3 rotY(vec3 p, float a){float c=cos(a),s=sin(a);return vec3(c*p.x+s*p.z,p.y,-s*p.x+c*p.z);}
+    void main(){ vec3 p = mix(rotY(aT0, uTime*0.32), rotY(aT1, uTime*0.12), uMix);
+    vec2 d = p.xy - uMouse; float k = exp(-dot(d,d)*1.3); p.xy += normalize(d+1e-4)*k*0.42; p.z += k*0.35;
+    vec4 mv = modelViewMatrix * vec4(p, 1.0); gl_Position = projectionMatrix * mv;
+    gl_PointSize = uSize * uPR * (0.55 + aRand * 1.1) * (6.0 / -mv.z);
+    float g = clamp(0.5 + 0.5 * p.x / 3.6 + (aRand - 0.5) * 0.28, 0.0, 1.0);
+    vCol = g < 0.5 ? mix(vec3(1.0,.30,.52), vec3(.64,.26,.93), g*2.0) : mix(vec3(.64,.26,.93), vec3(0.0,.62,1.0), g*2.0-1.0);
+    vA = uAlpha * (0.36 + 0.46 * aRand); }`,
+  fragmentShader: `varying vec3 vCol; varying float vA; void main(){ float d = length(gl_PointCoord - 0.5); if(d>0.5) discard; gl_FragColor = vec4(vCol, smoothstep(0.5,0.0,d)*vA); }`
+});
+const fxPts = new THREE.Points(fxGeo, fxMat); fxPts.frustumCulled = false; fxScene.add(fxPts);
+
+let scrollRatio = 0;
+function onScroll() {
+  const vh = window.innerHeight, max = Math.max(1, document.documentElement.scrollHeight - vh);
+  scrollRatio = window.scrollY / max;
+  document.getElementById("hdr").classList.toggle("s", window.scrollY > 30);
+  document.getElementById("sp").style.width = (scrollRatio * 100) + "%";
+}
+window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+const pointerNDC = new THREE.Vector2(0, 0);
+let pointerActive = false, nextBlink = 2.2, blinkP = -1, eyeX = 0, eyeY = 0, prevX = 0, prevY = 0;
+window.addEventListener("pointermove", (e) => { pointerNDC.x = (e.clientX / window.innerWidth) * 2 - 1; pointerNDC.y = -(e.clientY / window.innerHeight) * 2 + 1; pointerActive = true; }, { passive: true });
+window.addEventListener("resize", () => {
+  camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight);
+  fxCam.aspect = camera.aspect; fxCam.updateProjectionMatrix(); fxR.setSize(window.innerWidth, window.innerHeight);
+});
+
+const clock = new THREE.Clock();
+robotGroup.position.set(2.4, -1.0, 1.35);
+robotGroup.scale.setScalar(0.31);
+
+function animate() {
+  requestAnimationFrame(animate);
+  const delta = Math.min(clock.getDelta(), 0.05), t = clock.elapsedTime, isMob = window.innerWidth < 768;
+  const halfH = 6.8 * Math.tan((36 * Math.PI) / 360), halfW = halfH * camera.aspect;
+
+  fxMat.uniforms.uTime.value = t;
+  fxMat.uniforms.uMix.value += (scrollRatio - fxMat.uniforms.uMix.value) * Math.min(1, delta * 3);
+  fxMat.uniforms.uAlpha.value = Math.min(1, t / 1.2) * 0.85;
+  if (pointerActive) fxMat.uniforms.uMouse.value.set(pointerNDC.x * halfW, pointerNDC.y * halfH);
+  fxR.render(fxScene, fxCam);
+
+  const tx = THREE.MathUtils.clamp(pointerActive ? pointerNDC.x * halfW + (isMob ? 0 : 0.48) : halfW * 0.72, -halfW + 0.45, halfW - 0.45);
+  const ty = THREE.MathUtils.clamp(pointerActive ? pointerNDC.y * halfH - 0.04 : -halfH * 0.48, -halfH + 0.68, halfH - 0.35) + Math.sin(t * 2.4) * 0.035;
+  robotGroup.position.x = THREE.MathUtils.lerp(robotGroup.position.x, tx, delta * 4.8);
+  robotGroup.position.y = THREE.MathUtils.lerp(robotGroup.position.y, ty, delta * 4.8);
+  robotGroup.scale.setScalar(isMob ? 0.25 : 0.31);
+
+  const vx = (robotGroup.position.x - prevX) / Math.max(delta, 0.001), vy = (robotGroup.position.y - prevY) / Math.max(delta, 0.001);
+  prevX = robotGroup.position.x; prevY = robotGroup.position.y;
+  const roll = THREE.MathUtils.clamp(-vx * 0.045, -0.28, 0.28), pitch = THREE.MathUtils.clamp(-vy * 0.035, -0.2, 0.2);
+
+  const cX = pointerActive ? pointerNDC.x * halfW : 0, cY = pointerActive ? pointerNDC.y * halfH : 0;
+  const gx = pointerActive ? THREE.MathUtils.clamp((cX - robotGroup.position.x) / 1.4, -1, 1) : 0;
+  const gy = pointerActive ? THREE.MathUtils.clamp((cY - robotGroup.position.y) / 1.2, -1, 1) : 0;
+  eyeX = THREE.MathUtils.lerp(eyeX, gx, delta * 9); eyeY = THREE.MathUtils.lerp(eyeY, gy, delta * 9);
+  headGroup.rotation.y = THREE.MathUtils.lerp(headGroup.rotation.y, eyeX * 0.36, delta * 5.5);
+  headGroup.rotation.x = THREE.MathUtils.lerp(headGroup.rotation.x, -eyeY * 0.24 + pitch, delta * 5.5);
+  headGroup.rotation.z = THREE.MathUtils.lerp(headGroup.rotation.z, -eyeX * 0.07 + roll * 0.5, delta * 4.5);
+  bodyGroup.rotation.z = THREE.MathUtils.lerp(bodyGroup.rotation.z, roll, delta * 4.5);
+
+  if (t >= nextBlink && blinkP < 0) { blinkP = 0; nextBlink = t + 2.5 + Math.random() * 2.8; }
+  let bScale = 1;
+  if (blinkP >= 0) { blinkP += delta * 5.6; if (blinkP >= 1) blinkP = -1; else bScale = 1 - Math.sin(blinkP * Math.PI) * 0.94; }
+  drawEyes(eyeX, eyeY, bScale);
+  renderer.render(scene, camera);
+}
+animate();
+</script>
+</body>
+</html>
